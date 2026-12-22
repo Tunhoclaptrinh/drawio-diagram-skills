@@ -1,0 +1,12 @@
+%% title: 01 Lookup and result
+sequenceDiagram
+participant U as Reader <<actor>>
+participant W as Web <<boundary>>
+participant C as Catalog service <<control>>
+participant D as Catalog database <<database>>
+U->>W: search for a book
+W->>C: query catalog
+C->>D: find matching titles
+D-->>C: matches
+C-->>W: search result
+W-->>U: show result

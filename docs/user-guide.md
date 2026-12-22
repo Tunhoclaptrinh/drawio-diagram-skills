@@ -2,9 +2,9 @@
 
 *This guide is written in Vietnamese. An English overview is in the [README](../README.md).*
 
-Dành cho người dùng AI agent để vẽ hoặc rà soát sơ đồ BPMN trong draw.io: sinh viên, người làm phân tích nghiệp vụ, người viết tài liệu quy trình. Phiên bản: `1.0.0-rc.2`.
+Dành cho người dùng AI agent để vẽ hoặc rà soát sơ đồ BPMN trong draw.io: sinh viên, người làm phân tích nghiệp vụ, người viết tài liệu quy trình. Phiên bản: `1.0.0-rc.3`.
 
-Muốn vẽ loại khác? Xem [hướng dẫn chọn skill, mẫu và cài đặt](diagram-guide.md).
+BPMN hiện là một trong sáu bộ độc lập. Muốn vẽ loại khác? Xem [hướng dẫn chọn skill, mẫu và cài đặt](diagram-guide.md).
 
 ## Mục lục
 
@@ -49,7 +49,7 @@ Skill **không** chứng nhận sơ đồ đúng chuẩn OMG, không chạy quy 
 5. Kiểm tra gói:
 
    ```bash
-   python3 -B bpmn-drawio/scripts/smoke_package.py bpmn-drawio-1.0.0-rc.2-candidate.zip --drawio-root drawio --report smoke.json
+   python3 -B bpmn-drawio/scripts/smoke_package.py bpmn-drawio-1.0.0-rc.3.zip --drawio-root drawio --report smoke.json
    ```
 
 ## 3. Dùng qua agent

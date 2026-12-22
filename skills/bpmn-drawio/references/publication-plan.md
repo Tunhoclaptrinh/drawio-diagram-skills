@@ -1,3 +1,7 @@
+# Ghi chú lịch sử trước rc.3
+
+Phần dưới là kế hoạch rà soát từ rc.2. Trạng thái phát hành hiện hành nằm trong README/VERSION của bộ, không suy từ các mục kế hoạch này.
+
 # Kế hoạch chuẩn hóa và xuất bản bpmn-drawio
 
 Ngày khảo sát: **22/10/2026**. Đây là phân tích và kế hoạch triển khai, không phải xác nhận đã hoàn thành các hạng mục đề xuất. Nguồn và quy ước màu hiện hành ở [README](../README.md).

@@ -1,0 +1,18 @@
+%% title: 02 Alternatives and a shared reply
+sequenceDiagram
+participant U as Customer <<actor>>
+participant W as Web <<boundary>>
+participant C as Orders service <<control>>
+participant D as Orders database <<database>>
+U->>W: place order
+W->>C: create order
+C->>D: check availability
+D-->>C: availability
+alt available
+C->>D: save order and outbox row
+D-->>C: saved
+else unavailable
+C->>C: prepare rejection
+end
+C-->>W: order result
+W-->>U: show result

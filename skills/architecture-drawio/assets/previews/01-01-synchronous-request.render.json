@@ -1,0 +1,177 @@
+{
+  "sourceSha256": "ff2048547c7544d1476b884836826a47388d7d7190f8691e2d3dc62922e3a8b6",
+  "cells": 10,
+  "bounds": {
+    "x": 29.5,
+    "y": 69.5,
+    "width": 771,
+    "height": 430.5
+  },
+  "missingShapes": [],
+  "vertices": [
+    {
+      "id": "ui",
+      "x": 30,
+      "y": 70,
+      "width": 190,
+      "height": 80
+    },
+    {
+      "id": "api",
+      "x": 320,
+      "y": 70,
+      "width": 190,
+      "height": 80
+    },
+    {
+      "id": "svc",
+      "x": 610,
+      "y": 70,
+      "width": 190,
+      "height": 80
+    },
+    {
+      "id": "db",
+      "x": 610,
+      "y": 270,
+      "width": 190,
+      "height": 80
+    },
+    {
+      "id": "note",
+      "x": 30,
+      "y": 430,
+      "width": 770,
+      "height": 70
+    }
+  ],
+  "edges": [
+    {
+      "id": "http1",
+      "points": [
+        {
+          "x": 220,
+          "y": 110
+        },
+        {
+          "x": 320,
+          "y": 110.00000000000001
+        }
+      ]
+    },
+    {
+      "id": "http2",
+      "points": [
+        {
+          "x": 510,
+          "y": 110
+        },
+        {
+          "x": 610,
+          "y": 110.00000000000001
+        }
+      ]
+    },
+    {
+      "id": "sql",
+      "points": [
+        {
+          "x": 705,
+          "y": 150
+        },
+        {
+          "x": 705,
+          "y": 270
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": "ui",
+      "text": "Web UI",
+      "x": 98.5,
+      "y": 100.5,
+      "width": 53,
+      "height": 19
+    },
+    {
+      "id": "api",
+      "text": "API gateway",
+      "x": 370,
+      "y": 100.5,
+      "width": 90,
+      "height": 19
+    },
+    {
+      "id": "svc",
+      "text": "Orders service",
+      "x": 653,
+      "y": 100.5,
+      "width": 104,
+      "height": 19
+    },
+    {
+      "id": "db",
+      "text": "Orders database",
+      "x": 645.5,
+      "y": 300.5,
+      "width": 119,
+      "height": 19
+    },
+    {
+      "id": "http1",
+      "text": "HTTPS",
+      "x": 246,
+      "y": 103,
+      "width": 48,
+      "height": 16
+    },
+    {
+      "id": "http2",
+      "text": "HTTP",
+      "x": 540,
+      "y": 103,
+      "width": 39,
+      "height": 16
+    },
+    {
+      "id": "sql",
+      "text": "SQL",
+      "x": 689,
+      "y": 203,
+      "width": 31,
+      "height": 16
+    },
+    {
+      "id": "note",
+      "text": "Logical dependency view; response paths omitted. This does not establish a deployment topology or runtime health.",
+      "x": 32,
+      "y": 437,
+      "width": 768,
+      "height": 38
+    }
+  ],
+  "pageIndex": 1,
+  "pageId": "01 Synchronous request",
+  "pageName": "01 Synchronous request",
+  "tool": {
+    "version": "0.1.0",
+    "sha256": "268b7f708aeebb20efc0b1340be49bebeb50faf8d569ddc21259f1c84e378bb1",
+    "files": 6
+  },
+  "drawioCommit": "17b367b91dbab91804f852645788d7ffb46dcb79",
+  "viewerSha256": "15777571ef7c042b2a4a6c6d29052f416fbaaaae5dcf868521c4a3a75f2147d8",
+  "textMode": "plain",
+  "flattenedLabels": [
+    "ui",
+    "api",
+    "svc",
+    "db",
+    "http1",
+    "http2",
+    "sql",
+    "note"
+  ],
+  "svgSha256": "6d4567d1a4fe6ab1759c33e4da1340054b42cfdad4839736db478b999da87efe"
+}

@@ -1,5 +1,3 @@
-# Sequence example
+# Ví dụ sequence trước khi tách bộ độc lập
 
-[Editable draw.io](borrow.drawio) · [PNG](01-borrow-a-book.png) · [SVG](01-borrow-a-book.svg) · [Input](../../skills/uml-drawio/assets/example-borrow.seq).
-
-Illustrative library scenario; not runtime evidence. It exercises BCE heads, an asynchronous broker message, replies and `alt` operands. Activation bars are inferred; review them in each operand. The sample does not define a production transaction or availability reservation protocol.
+Nguồn cũ ở [release uml-drawio 0.1.2](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/tree/uml-drawio-v0.1.2). Dùng [sequence-drawio hiện hành](../../skills/sequence-drawio/README.md) với ba ví dụ, renderer và overlap checker đóng ngay trong bộ.

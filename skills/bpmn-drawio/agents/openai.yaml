@@ -1,3 +1,4 @@
 interface:
-  display_name: "BPMN · draw.io"
-  short_description: "Vẽ và rà soát BPMN đúng nghiệp vụ, ký pháp và bố cục"
+  display_name: "Draw.io · BPMN process and collaboration"
+  short_description: "Vẽ BPMN, pool/lane, event, gateway và kiểm bố cục"
+  default_prompt: "Use $bpmn-drawio to model the supplied business process, render editable normal and color diagrams, and review notation and layout."

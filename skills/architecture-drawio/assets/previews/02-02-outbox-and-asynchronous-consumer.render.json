@@ -1,0 +1,293 @@
+{
+  "sourceSha256": "ff2048547c7544d1476b884836826a47388d7d7190f8691e2d3dc62922e3a8b6",
+  "cells": 16,
+  "bounds": {
+    "x": 29.5,
+    "y": 29.5,
+    "width": 1221,
+    "height": 595.5
+  },
+  "missingShapes": [],
+  "vertices": [
+    {
+      "id": "orders",
+      "x": 30,
+      "y": 30,
+      "width": 330,
+      "height": 470
+    },
+    {
+      "id": "o-svc",
+      "x": 80,
+      "y": 95,
+      "width": 230,
+      "height": 70
+    },
+    {
+      "id": "o-db",
+      "x": 80,
+      "y": 240,
+      "width": 230,
+      "height": 70
+    },
+    {
+      "id": "relay",
+      "x": 80,
+      "y": 385,
+      "width": 230,
+      "height": 70
+    },
+    {
+      "id": "bus",
+      "x": 510,
+      "y": 380,
+      "width": 210,
+      "height": 75
+    },
+    {
+      "id": "notifs",
+      "x": 900,
+      "y": 30,
+      "width": 350,
+      "height": 470
+    },
+    {
+      "id": "n-svc",
+      "x": 950,
+      "y": 95,
+      "width": 250,
+      "height": 70
+    },
+    {
+      "id": "n-db",
+      "x": 950,
+      "y": 330,
+      "width": 250,
+      "height": 90
+    },
+    {
+      "id": "note",
+      "x": 30,
+      "y": 550,
+      "width": 1220,
+      "height": 75
+    }
+  ],
+  "edges": [
+    {
+      "id": "write",
+      "points": [
+        {
+          "x": 195,
+          "y": 165
+        },
+        {
+          "x": 195,
+          "y": 240
+        }
+      ]
+    },
+    {
+      "id": "read",
+      "points": [
+        {
+          "x": 195,
+          "y": 310
+        },
+        {
+          "x": 195,
+          "y": 385
+        }
+      ]
+    },
+    {
+      "id": "publish",
+      "points": [
+        {
+          "x": 310,
+          "y": 419.3154761904762
+        },
+        {
+          "x": 510,
+          "y": 418.125
+        }
+      ]
+    },
+    {
+      "id": "consume",
+      "points": [
+        {
+          "x": 720,
+          "y": 417.2162162162162
+        },
+        {
+          "x": 800,
+          "y": 417
+        },
+        {
+          "x": 800,
+          "y": 130
+        },
+        {
+          "x": 950,
+          "y": 130.00000000000003
+        }
+      ]
+    },
+    {
+      "id": "dedup",
+      "points": [
+        {
+          "x": 1075,
+          "y": 165
+        },
+        {
+          "x": 1075,
+          "y": 330
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": "orders",
+      "text": "Orders ownership boundary",
+      "x": 88,
+      "y": 38.5,
+      "width": 214,
+      "height": 19
+    },
+    {
+      "id": "o-svc",
+      "text": "Orders service",
+      "x": 143,
+      "y": 120.5,
+      "width": 104,
+      "height": 19
+    },
+    {
+      "id": "o-db",
+      "text": "Orders DB + outbox",
+      "x": 124,
+      "y": 265.5,
+      "width": 142,
+      "height": 19
+    },
+    {
+      "id": "relay",
+      "text": "Outbox relay",
+      "x": 149.5,
+      "y": 410.5,
+      "width": 91,
+      "height": 19
+    },
+    {
+      "id": "write",
+      "text": "one local transaction",
+      "x": 129,
+      "y": 196,
+      "width": 131,
+      "height": 16
+    },
+    {
+      "id": "read",
+      "text": "pending event rows",
+      "x": 133,
+      "y": 341,
+      "width": 124,
+      "height": 16
+    },
+    {
+      "id": "bus",
+      "text": "Message broker",
+      "x": 557.5,
+      "y": 408,
+      "width": 115,
+      "height": 19
+    },
+    {
+      "id": "publish",
+      "text": "OrderCreated",
+      "x": 366,
+      "y": 411,
+      "width": 88,
+      "height": 16.720001220703125
+    },
+    {
+      "id": "notifs",
+      "text": "Notifications ownership boundary",
+      "x": 945.5,
+      "y": 38.5,
+      "width": 259,
+      "height": 19
+    },
+    {
+      "id": "n-svc",
+      "text": "Notification consumer",
+      "x": 998,
+      "y": 120.5,
+      "width": 154,
+      "height": 19
+    },
+    {
+      "id": "n-db",
+      "text": "Notification DB + processed IDs",
+      "x": 962,
+      "y": 365.5,
+      "width": 226,
+      "height": 19
+    },
+    {
+      "id": "consume",
+      "text": "OrderCreated",
+      "x": 756,
+      "y": 231,
+      "width": 88,
+      "height": 16
+    },
+    {
+      "id": "dedup",
+      "text": "deduplicate + store",
+      "x": 1014,
+      "y": 241,
+      "width": 121,
+      "height": 16
+    },
+    {
+      "id": "note",
+      "text": "Illustrative at-least-once delivery model: consumers must handle duplicates. Outbox publication is not a distributed transaction.",
+      "x": 32,
+      "y": 557,
+      "width": 895,
+      "height": 19
+    }
+  ],
+  "pageIndex": 2,
+  "pageId": "02 Outbox and asynchronous consumer",
+  "pageName": "02 Outbox and asynchronous consumer",
+  "tool": {
+    "version": "0.1.0",
+    "sha256": "268b7f708aeebb20efc0b1340be49bebeb50faf8d569ddc21259f1c84e378bb1",
+    "files": 6
+  },
+  "drawioCommit": "17b367b91dbab91804f852645788d7ffb46dcb79",
+  "viewerSha256": "15777571ef7c042b2a4a6c6d29052f416fbaaaae5dcf868521c4a3a75f2147d8",
+  "textMode": "plain",
+  "flattenedLabels": [
+    "orders",
+    "o-svc",
+    "o-db",
+    "relay",
+    "write",
+    "read",
+    "bus",
+    "publish",
+    "notifs",
+    "n-svc",
+    "n-db",
+    "consume",
+    "dedup",
+    "note"
+  ],
+  "svgSha256": "21f69a8ef11dc0d2d797ebeebdd321059697d085904e8606a9de4dc0c2a02167"
+}

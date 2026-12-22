@@ -1,0 +1,30 @@
+{
+  "source": "assets/examples.drawio",
+  "sourceSha256": "82bc01c4f655e7a9f0e931cefa5e065fb82c0e5196292611dc3567f28a1f9d4c",
+  "tool": {
+    "version": "0.1.0",
+    "sha256": "268b7f708aeebb20efc0b1340be49bebeb50faf8d569ddc21259f1c84e378bb1",
+    "files": 6
+  },
+  "drawioCommit": "17b367b91dbab91804f852645788d7ffb46dcb79",
+  "viewerSha256": "15777571ef7c042b2a4a6c6d29052f416fbaaaae5dcf868521c4a3a75f2147d8",
+  "textMode": "plain",
+  "pages": [
+    {
+      "index": 1,
+      "id": "01 Order lifecycle",
+      "name": "01 Order lifecycle",
+      "stem": "01-01-order-lifecycle",
+      "svg": "01-01-order-lifecycle.svg",
+      "png": "01-01-order-lifecycle.png"
+    },
+    {
+      "index": 2,
+      "id": "02 Derived dispute projection",
+      "name": "02 Derived dispute projection",
+      "stem": "02-02-derived-dispute-projection",
+      "svg": "02-02-derived-dispute-projection.svg",
+      "png": "02-02-derived-dispute-projection.png"
+    }
+  ]
+}

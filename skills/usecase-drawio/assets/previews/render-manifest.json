@@ -1,0 +1,30 @@
+{
+  "source": "assets/examples.drawio",
+  "sourceSha256": "51fa13c65d0490ff5685e2101500762e2c6337f0417b754a5a4b0d10d88e62cf",
+  "tool": {
+    "version": "0.1.0",
+    "sha256": "268b7f708aeebb20efc0b1340be49bebeb50faf8d569ddc21259f1c84e378bb1",
+    "files": 6
+  },
+  "drawioCommit": "17b367b91dbab91804f852645788d7ffb46dcb79",
+  "viewerSha256": "15777571ef7c042b2a4a6c6d29052f416fbaaaae5dcf868521c4a3a75f2147d8",
+  "textMode": "plain",
+  "pages": [
+    {
+      "index": 1,
+      "id": "01 Basic customer goals",
+      "name": "01 Basic customer goals",
+      "stem": "01-01-basic-customer-goals",
+      "svg": "01-01-basic-customer-goals.svg",
+      "png": "01-01-basic-customer-goals.png"
+    },
+    {
+      "index": 2,
+      "id": "02 Include and extend",
+      "name": "02 Include and extend",
+      "stem": "02-02-include-and-extend",
+      "svg": "02-02-include-and-extend.svg",
+      "png": "02-02-include-and-extend.png"
+    }
+  ]
+}

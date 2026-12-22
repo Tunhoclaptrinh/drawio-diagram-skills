@@ -1,0 +1,291 @@
+{
+  "sourceSha256": "82bc01c4f655e7a9f0e931cefa5e065fb82c0e5196292611dc3567f28a1f9d4c",
+  "cells": 18,
+  "bounds": {
+    "x": 29.5,
+    "y": 104.5,
+    "width": 1257,
+    "height": 296
+  },
+  "missingShapes": [],
+  "vertices": [
+    {
+      "id": "start",
+      "x": 30,
+      "y": 130,
+      "width": 22,
+      "height": 22
+    },
+    {
+      "id": "new",
+      "x": 110,
+      "y": 105,
+      "width": 190,
+      "height": 70
+    },
+    {
+      "id": "confirm",
+      "x": 405,
+      "y": 105,
+      "width": 190,
+      "height": 70
+    },
+    {
+      "id": "ship",
+      "x": 700,
+      "y": 105,
+      "width": 190,
+      "height": 70
+    },
+    {
+      "id": "delivered",
+      "x": 1000,
+      "y": 105,
+      "width": 190,
+      "height": 70
+    },
+    {
+      "id": "cancel",
+      "x": 405,
+      "y": 330,
+      "width": 190,
+      "height": 70
+    },
+    {
+      "id": "end",
+      "x": 1260,
+      "y": 128,
+      "width": 26,
+      "height": 26
+    },
+    {
+      "id": "end-c",
+      "x": 705,
+      "y": 352,
+      "width": 26,
+      "height": 26
+    }
+  ],
+  "edges": [
+    {
+      "id": "initial",
+      "points": [
+        {
+          "x": 52,
+          "y": 141
+        },
+        {
+          "x": 110,
+          "y": 140.57926829268294
+        }
+      ]
+    },
+    {
+      "id": "confirm-e",
+      "points": [
+        {
+          "x": 300,
+          "y": 140
+        },
+        {
+          "x": 405,
+          "y": 140
+        }
+      ]
+    },
+    {
+      "id": "ship-e",
+      "points": [
+        {
+          "x": 595,
+          "y": 140
+        },
+        {
+          "x": 700,
+          "y": 140
+        }
+      ]
+    },
+    {
+      "id": "deliver",
+      "points": [
+        {
+          "x": 890,
+          "y": 140
+        },
+        {
+          "x": 1000,
+          "y": 140
+        }
+      ]
+    },
+    {
+      "id": "cancel1",
+      "points": [
+        {
+          "x": 205,
+          "y": 175
+        },
+        {
+          "x": 205,
+          "y": 365
+        },
+        {
+          "x": 405,
+          "y": 365
+        }
+      ]
+    },
+    {
+      "id": "cancel2",
+      "points": [
+        {
+          "x": 500,
+          "y": 175
+        },
+        {
+          "x": 500,
+          "y": 330
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "points": [
+        {
+          "x": 1190,
+          "y": 140.53370786516854
+        },
+        {
+          "x": 1260,
+          "y": 140.92696629213484
+        }
+      ]
+    },
+    {
+      "id": "finish-c",
+      "points": [
+        {
+          "x": 595,
+          "y": 365
+        },
+        {
+          "x": 705,
+          "y": 365
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": "new",
+      "text": "Created",
+      "x": 176.5,
+      "y": 130.5,
+      "width": 57,
+      "height": 19
+    },
+    {
+      "id": "confirm",
+      "text": "Confirmed",
+      "x": 463,
+      "y": 130.5,
+      "width": 74,
+      "height": 19
+    },
+    {
+      "id": "ship",
+      "text": "Shipped",
+      "x": 765.5,
+      "y": 130.5,
+      "width": 59,
+      "height": 19
+    },
+    {
+      "id": "delivered",
+      "text": "Delivered",
+      "x": 1061,
+      "y": 130.5,
+      "width": 68,
+      "height": 19
+    },
+    {
+      "id": "cancel",
+      "text": "Cancelled",
+      "x": 464.5,
+      "y": 355.5,
+      "width": 71,
+      "height": 19
+    },
+    {
+      "id": "confirm-e",
+      "text": "confirm [valid]",
+      "x": 308,
+      "y": 133,
+      "width": 89,
+      "height": 16
+    },
+    {
+      "id": "ship-e",
+      "text": "dispatch",
+      "x": 620,
+      "y": 133,
+      "width": 55,
+      "height": 16
+    },
+    {
+      "id": "deliver",
+      "text": "deliver",
+      "x": 923,
+      "y": 133,
+      "width": 44,
+      "height": 16
+    },
+    {
+      "id": "cancel1",
+      "text": "cancel",
+      "x": 188,
+      "y": 358,
+      "width": 43,
+      "height": 16
+    },
+    {
+      "id": "cancel2",
+      "text": "cancel [not shipped]",
+      "x": 436,
+      "y": 246,
+      "width": 127,
+      "height": 16
+    }
+  ],
+  "pageIndex": 1,
+  "pageId": "01 Order lifecycle",
+  "pageName": "01 Order lifecycle",
+  "tool": {
+    "version": "0.1.0",
+    "sha256": "268b7f708aeebb20efc0b1340be49bebeb50faf8d569ddc21259f1c84e378bb1",
+    "files": 6
+  },
+  "drawioCommit": "17b367b91dbab91804f852645788d7ffb46dcb79",
+  "viewerSha256": "15777571ef7c042b2a4a6c6d29052f416fbaaaae5dcf868521c4a3a75f2147d8",
+  "textMode": "plain",
+  "flattenedLabels": [
+    "start",
+    "new",
+    "confirm",
+    "ship",
+    "delivered",
+    "cancel",
+    "initial",
+    "confirm-e",
+    "ship-e",
+    "deliver",
+    "cancel1",
+    "cancel2",
+    "end",
+    "finish",
+    "end-c",
+    "finish-c"
+  ],
+  "svgSha256": "86e83485b03036d369ab4def2fc486d7e50858f47c04136264ada9e6988121ac"
+}

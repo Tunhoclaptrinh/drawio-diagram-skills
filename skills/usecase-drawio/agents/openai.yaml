@@ -1,0 +1,4 @@
+interface:
+  display_name: "Draw.io · UML use case"
+  short_description: "Vẽ use case, actor, phạm vi và quan hệ UML"
+  default_prompt: "Use $usecase-drawio to model the supplied source, create an editable draw.io diagram, export previews and explain the checks performed."

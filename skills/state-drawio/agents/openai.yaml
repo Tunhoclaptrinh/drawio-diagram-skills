@@ -1,0 +1,4 @@
+interface:
+  display_name: "Draw.io · UML state / derived-state views"
+  short_description: "Vẽ trạng thái, sự kiện, guard và chuyển tiếp"
+  default_prompt: "Use $state-drawio to model the supplied source, create an editable draw.io diagram, export previews and explain the checks performed."

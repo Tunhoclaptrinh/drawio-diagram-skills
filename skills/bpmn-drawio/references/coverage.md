@@ -1,4 +1,6 @@
-# Phạm vi hỗ trợ — 1.0.0-rc.2
+# Phạm vi hỗ trợ — 1.0.0-rc.3
+
+Phạm vi ký pháp giữ nguyên từ rc.2; rc.3 thay đổi cách đóng gói độc lập, tài liệu và ví dụ.
 
 Mục tiêu: tài liệu hóa **Process và Collaboration theo BPMN 2.0.2** trong draw.io. Đây là tập kiểm tra chọn lọc, không phải engine hoặc chứng nhận toàn bộ chuẩn. Nguồn quy tắc/trang ở [bpmn-rules.md](bpmn-rules.md); nguồn implementation ở [drawio-workflow.md](drawio-workflow.md).
 

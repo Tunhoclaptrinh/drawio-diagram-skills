@@ -1,0 +1,38 @@
+{
+  "source": "assets/examples.drawio",
+  "sourceSha256": "18f93eb559071a7020bc8b4bf10ff3eb60769b9573dbfac838a06a2ab8640123",
+  "tool": {
+    "version": "0.1.0",
+    "sha256": "268b7f708aeebb20efc0b1340be49bebeb50faf8d569ddc21259f1c84e378bb1",
+    "files": 6
+  },
+  "drawioCommit": "17b367b91dbab91804f852645788d7ffb46dcb79",
+  "viewerSha256": "15777571ef7c042b2a4a6c6d29052f416fbaaaae5dcf868521c4a3a75f2147d8",
+  "textMode": "plain",
+  "pages": [
+    {
+      "index": 1,
+      "id": "CFG",
+      "name": "CFG",
+      "stem": "01-cfg",
+      "svg": "01-cfg.svg",
+      "png": "01-cfg.png"
+    },
+    {
+      "index": 2,
+      "id": "Loop",
+      "name": "Loop",
+      "stem": "02-loop",
+      "svg": "02-loop.svg",
+      "png": "02-loop.png"
+    },
+    {
+      "index": 3,
+      "id": "Short circuit",
+      "name": "Short circuit",
+      "stem": "03-short-circuit",
+      "svg": "03-short-circuit.svg",
+      "png": "03-short-circuit.png"
+    }
+  ]
+}

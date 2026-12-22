@@ -2,6 +2,10 @@
 
 Each skill is versioned separately. Git tags look like `<skill>-v<version>`, for example `bpmn-drawio-v1.0.0-rc.2`.
 
+## Six independent packages — 2026-12-22
+
+Split the former general modeling skill into usecase-drawio, state-drawio, cfg-drawio and architecture-drawio. Sequence is now sequence-drawio. Every new package owns its renderer, parser, doctor, inspector/checker, tests, examples and packaging tool; no sibling installation is required. BPMN rc.3 adds self-contained example previews and consistent packaging. Retired broad legacy identifiers with a migration guide. Added source mappings, domain-specific references, fourteen reviewed preview pages, isolated ZIP tests/rendering, and clearer sequence parser errors.
+
 ## drawio-diagrams 0.1.1 / uml-drawio 0.1.2 — 2026-12-22
 
 Documentation and discoverability release. Both ZIPs now include self-contained READMEs and PNG previews. Added precise UI names and default prompts, a shared diagram-selection guide, and a five-image gallery on GitHub Pages. Kept installed skill identifiers stable. No changes to model generation or inspector semantics; the existing 96-test suite is retained.

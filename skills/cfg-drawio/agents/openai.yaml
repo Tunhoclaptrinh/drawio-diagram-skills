@@ -1,0 +1,4 @@
+interface:
+  display_name: "Draw.io · Control-flow graphs (CFG)"
+  short_description: "Vẽ CFG, ánh xạ mã, nhánh và độ phức tạp"
+  default_prompt: "Use $cfg-drawio to model the supplied source, create an editable draw.io diagram, export previews and explain the checks performed."

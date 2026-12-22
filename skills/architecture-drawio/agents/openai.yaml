@@ -1,0 +1,4 @@
+interface:
+  display_name: "Draw.io · Software architecture views"
+  short_description: "Vẽ kiến trúc, giao tiếp và sở hữu dữ liệu"
+  default_prompt: "Use $architecture-drawio to model the supplied source, create an editable draw.io diagram, export previews and explain the checks performed."

@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="01 Order lifecycle" id="01 Order lifecycle">
+    <mxGraphModel page="1" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="start" value="" vertex="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#172b42;strokeColor=#334155;ellipse;fillColor=#172b42;">
+          <mxGeometry as="geometry" x="30" y="130" width="22" height="22" />
+        </mxCell>
+        <mxCell id="new" value="Created" vertex="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#172b42;strokeColor=#334155;rounded=1;fillColor=#dbeafe;">
+          <mxGeometry as="geometry" x="110" y="105" width="190" height="70" />
+        </mxCell>
+        <mxCell id="confirm" value="Confirmed" vertex="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#172b42;strokeColor=#334155;rounded=1;fillColor=#dcfce7;">
+          <mxGeometry as="geometry" x="405" y="105" width="190" height="70" />
+        </mxCell>
+        <mxCell id="ship" value="Shipped" vertex="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#172b42;strokeColor=#334155;rounded=1;fillColor=#fef3c7;">
+          <mxGeometry as="geometry" x="700" y="105" width="190" height="70" />
+        </mxCell>
+        <mxCell id="delivered" value="Delivered" vertex="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#172b42;strokeColor=#334155;rounded=1;fillColor=#dcfce7;">
+          <mxGeometry as="geometry" x="1000" y="105" width="190" height="70" />
+        </mxCell>
+        <mxCell id="cancel" value="Cancelled" vertex="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#172b42;strokeColor=#334155;rounded=1;fillColor=#fee2e2;">
+          <mxGeometry as="geometry" x="405" y="330" width="190" height="70" />
+        </mxCell>
+        <mxCell id="initial" value="" edge="1" parent="1" source="start" target="new" style="html=1;fontFamily=Arial;fontSize=14;endArrow=block;endFill=1;strokeColor=#334155;labelBackgroundColor=#ffffff;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="confirm-e" value="confirm [valid]" edge="1" parent="1" source="new" target="confirm" style="html=1;fontFamily=Arial;fontSize=14;endArrow=block;endFill=1;strokeColor=#334155;labelBackgroundColor=#ffffff;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="ship-e" value="dispatch" edge="1" parent="1" source="confirm" target="ship" style="html=1;fontFamily=Arial;fontSize=14;endArrow=block;endFill=1;strokeColor=#334155;labelBackgroundColor=#ffffff;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="deliver" value="deliver" edge="1" parent="1" source="ship" target="delivered" style="html=1;fontFamily=Arial;fontSize=14;endArrow=block;endFill=1;strokeColor=#334155;labelBackgroundColor=#ffffff;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="cancel1" value="cancel" edge="1" parent="1" source="new" target="cancel" style="html=1;fontFamily=Arial;fontSize=14;endArrow=block;endFill=1;strokeColor=#334155;labelBackgroundColor=#ffffff;rounded=0;exitX=0.5;exitY=1;entryX=0;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="205" y="365" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cancel2" value="cancel [not shipped]" edge="1" parent="1" source="confirm" target="cancel" style="html=1;fontFamily=Arial;fontSize=14;endArrow=block;endFill=1;strokeColor=#334155;labelBackgroundColor=#ffffff;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="end" value="" vertex="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#172b42;strokeColor=#334155;shape=endState;fillColor=#172b42;">
+          <mxGeometry as="geometry" x="1260" y="128" width="26" height="26" />
+        </mxCell>
+        <mxCell id="finish" value="" edge="1" parent="1" source="delivered" target="end" style="html=1;fontFamily=Arial;fontSize=14;endArrow=block;endFill=1;strokeColor=#334155;labelBackgroundColor=#ffffff;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="end-c" value="" vertex="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#172b42;strokeColor=#334155;shape=endState;fillColor=#172b42;">
+          <mxGeometry as="geometry" x="705" y="352" width="26" height="26" />
+        </mxCell>
+        <mxCell id="finish-c" value="" edge="1" parent="1" source="cancel" target="end-c" style="html=1;fontFamily=Arial;fontSize=14;endArrow=block;endFill=1;strokeColor=#334155;labelBackgroundColor=#ffffff;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="02 Derived dispute projection" id="02 Derived dispute projection">
+    <mxGraphModel page="1" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="s0" value="No open disputes" vertex="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#172b42;strokeColor=#334155;rounded=1;fillColor=#dcfce7;">
+          <mxGeometry as="geometry" x="40" y="100" width="270" height="90" />
+        </mxCell>
+        <mxCell id="s1" value="One or more open disputes" vertex="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#172b42;strokeColor=#334155;rounded=1;fillColor=#fef3c7;">
+          <mxGeometry as="geometry" x="680" y="100" width="300" height="90" />
+        </mxCell>
+        <mxCell id="open" value="open [valid]" edge="1" parent="1" source="s0" target="s1" style="html=1;fontFamily=Arial;fontSize=14;endArrow=block;endFill=1;strokeColor=#334155;labelBackgroundColor=#ffffff;rounded=0;exitX=1;exitY=0.22;entryX=0;entryY=0.22;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="close" value="resolve [last open dispute]" edge="1" parent="1" source="s1" target="s0" style="html=1;fontFamily=Arial;fontSize=14;endArrow=block;endFill=1;strokeColor=#334155;labelBackgroundColor=#ffffff;rounded=0;exitX=0;exitY=0.78;entryX=1;entryY=0.78;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="other" value="open another / resolve non-last" edge="1" parent="1" source="s1" target="s1" style="html=1;fontFamily=Arial;fontSize=14;endArrow=block;endFill=1;strokeColor=#334155;labelBackgroundColor=#ffffff;rounded=0;exitX=0.25;exitY=1;entryX=0.75;entryY=1;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="755" y="280" />
+              <mxPoint x="905" y="280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="note" value="Recomputed from history. Invalid or unauthorized events do not change the projection." vertex="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#172b42;strokeColor=#334155;text;strokeColor=none;fillColor=none;align=left;">
+          <mxGeometry as="geometry" x="40" y="365" width="940" height="70" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

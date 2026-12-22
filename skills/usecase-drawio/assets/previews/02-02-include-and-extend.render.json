@@ -1,0 +1,199 @@
+{
+  "sourceSha256": "51fa13c65d0490ff5685e2101500762e2c6337f0417b754a5a4b0d10d88e62cf",
+  "cells": 12,
+  "bounds": {
+    "x": 48,
+    "y": 19.5,
+    "width": 1022.5,
+    "height": 411
+  },
+  "missingShapes": [],
+  "vertices": [
+    {
+      "id": "sys",
+      "x": 240,
+      "y": 20,
+      "width": 830,
+      "height": 410
+    },
+    {
+      "id": "book",
+      "x": 310,
+      "y": 135,
+      "width": 250,
+      "height": 70
+    },
+    {
+      "id": "check",
+      "x": 755,
+      "y": 135,
+      "width": 250,
+      "height": 70
+    },
+    {
+      "id": "voucher",
+      "x": 755,
+      "y": 310,
+      "width": 250,
+      "height": 70
+    },
+    {
+      "id": "cancel",
+      "x": 310,
+      "y": 310,
+      "width": 250,
+      "height": 70
+    },
+    {
+      "id": "a",
+      "x": 50,
+      "y": 175,
+      "width": 65,
+      "height": 105
+    }
+  ],
+  "edges": [
+    {
+      "id": "book-a",
+      "points": [
+        {
+          "x": 115,
+          "y": 222.18146880698384
+        },
+        {
+          "x": 326.79266167756856,
+          "y": 187.52221103516646
+        }
+      ]
+    },
+    {
+      "id": "cancel-a",
+      "points": [
+        {
+          "x": 115,
+          "y": 238.34244667396902
+        },
+        {
+          "x": 354.4669293562073,
+          "y": 318.2319054962394
+        }
+      ]
+    },
+    {
+      "id": "include",
+      "points": [
+        {
+          "x": 560,
+          "y": 170
+        },
+        {
+          "x": 755,
+          "y": 170
+        }
+      ]
+    },
+    {
+      "id": "extend",
+      "points": [
+        {
+          "x": 755,
+          "y": 345
+        },
+        {
+          "x": 542.186615714068,
+          "y": 188.00735143996343
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": "sys",
+      "text": "Seat booking",
+      "x": 605,
+      "y": 28.5,
+      "width": 100,
+      "height": 19
+    },
+    {
+      "id": "book",
+      "text": "Book seats",
+      "x": 395.5,
+      "y": 160.5,
+      "width": 79,
+      "height": 19
+    },
+    {
+      "id": "check",
+      "text": "Check availability",
+      "x": 818,
+      "y": 160.5,
+      "width": 124,
+      "height": 19
+    },
+    {
+      "id": "voucher",
+      "text": "Apply voucher",
+      "x": 829.5,
+      "y": 335.5,
+      "width": 101,
+      "height": 19
+    },
+    {
+      "id": "cancel",
+      "text": "Cancel booking",
+      "x": 380,
+      "y": 335.5,
+      "width": 110,
+      "height": 19
+    },
+    {
+      "id": "a",
+      "text": "Customer",
+      "x": 48,
+      "y": 287,
+      "width": 69,
+      "height": 19
+    },
+    {
+      "id": "include",
+      "text": "«include»",
+      "x": 627,
+      "y": 163,
+      "width": 62,
+      "height": 16
+    },
+    {
+      "id": "extend",
+      "text": "«extend»\n[voucher supplied]",
+      "x": 590,
+      "y": 251,
+      "width": 116,
+      "height": 33.1400146484375
+    }
+  ],
+  "pageIndex": 2,
+  "pageId": "02 Include and extend",
+  "pageName": "02 Include and extend",
+  "tool": {
+    "version": "0.1.0",
+    "sha256": "268b7f708aeebb20efc0b1340be49bebeb50faf8d569ddc21259f1c84e378bb1",
+    "files": 6
+  },
+  "drawioCommit": "17b367b91dbab91804f852645788d7ffb46dcb79",
+  "viewerSha256": "15777571ef7c042b2a4a6c6d29052f416fbaaaae5dcf868521c4a3a75f2147d8",
+  "textMode": "plain",
+  "flattenedLabels": [
+    "sys",
+    "a",
+    "book",
+    "check",
+    "voucher",
+    "cancel",
+    "book-a",
+    "cancel-a",
+    "include",
+    "extend"
+  ],
+  "svgSha256": "d298909553096e457c313a6a4b67164b424c74a005883bf692104858ed927c10"
+}

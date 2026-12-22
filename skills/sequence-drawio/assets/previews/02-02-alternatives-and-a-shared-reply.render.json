@@ -1,0 +1,532 @@
+{
+  "sourceSha256": "29ca38db8fab1432e78c4fd866aeaca19cf589dd9842f3c56ad525b31782894d",
+  "cells": 40,
+  "bounds": {
+    "x": 30,
+    "y": 14,
+    "width": 1050,
+    "height": 711
+  },
+  "missingShapes": [],
+  "vertices": [
+    {
+      "id": "v1",
+      "x": 30,
+      "y": 14,
+      "width": 1050,
+      "height": 34
+    },
+    {
+      "id": "v2",
+      "x": 40,
+      "y": 342,
+      "width": 970,
+      "height": 234
+    },
+    {
+      "id": "v3",
+      "x": 104,
+      "y": 344,
+      "width": 900,
+      "height": 20
+    },
+    {
+      "id": "v5",
+      "x": 50,
+      "y": 472,
+      "width": 420,
+      "height": 18
+    },
+    {
+      "id": "v6",
+      "x": 139,
+      "y": 52,
+      "width": 22,
+      "height": 34
+    },
+    {
+      "id": "v7",
+      "x": 40,
+      "y": 87,
+      "width": 220,
+      "height": 32
+    },
+    {
+      "id": "v9",
+      "x": 377,
+      "y": 52,
+      "width": 46,
+      "height": 34
+    },
+    {
+      "id": "v10",
+      "x": 290,
+      "y": 87,
+      "width": 220,
+      "height": 32
+    },
+    {
+      "id": "v12",
+      "x": 633,
+      "y": 52,
+      "width": 34,
+      "height": 34
+    },
+    {
+      "id": "v13",
+      "x": 540,
+      "y": 87,
+      "width": 220,
+      "height": 32
+    },
+    {
+      "id": "v15",
+      "x": 883,
+      "y": 52,
+      "width": 34,
+      "height": 34
+    },
+    {
+      "id": "v16",
+      "x": 790,
+      "y": 87,
+      "width": 220,
+      "height": 32
+    },
+    {
+      "id": "v18",
+      "x": 395,
+      "y": 192,
+      "width": 10,
+      "height": 472
+    },
+    {
+      "id": "v19",
+      "x": 645,
+      "y": 234,
+      "width": 10,
+      "height": 388
+    },
+    {
+      "id": "v21",
+      "x": 154,
+      "y": 173,
+      "width": 242,
+      "height": 16
+    },
+    {
+      "id": "v23",
+      "x": 404,
+      "y": 215,
+      "width": 242,
+      "height": 16
+    },
+    {
+      "id": "v25",
+      "x": 654,
+      "y": 257,
+      "width": 242,
+      "height": 16
+    },
+    {
+      "id": "v27",
+      "x": 654,
+      "y": 299,
+      "width": 242,
+      "height": 16
+    },
+    {
+      "id": "v29",
+      "x": 654,
+      "y": 391,
+      "width": 242,
+      "height": 16
+    },
+    {
+      "id": "v31",
+      "x": 654,
+      "y": 433,
+      "width": 242,
+      "height": 16
+    },
+    {
+      "id": "v33",
+      "x": 694,
+      "y": 526,
+      "width": 200,
+      "height": 24
+    },
+    {
+      "id": "v35",
+      "x": 404,
+      "y": 599,
+      "width": 242,
+      "height": 16
+    },
+    {
+      "id": "v37",
+      "x": 154,
+      "y": 641,
+      "width": 242,
+      "height": 16
+    },
+    {
+      "id": "v38",
+      "x": 30,
+      "y": 704,
+      "width": 1050,
+      "height": 20
+    }
+  ],
+  "edges": [
+    {
+      "id": "e4",
+      "points": [
+        {
+          "x": 40,
+          "y": 470
+        },
+        {
+          "x": 1010,
+          "y": 470
+        }
+      ]
+    },
+    {
+      "id": "e8",
+      "points": [
+        {
+          "x": 150,
+          "y": 126
+        },
+        {
+          "x": 150,
+          "y": 690
+        }
+      ]
+    },
+    {
+      "id": "e11",
+      "points": [
+        {
+          "x": 400,
+          "y": 126
+        },
+        {
+          "x": 400,
+          "y": 690
+        }
+      ]
+    },
+    {
+      "id": "e14",
+      "points": [
+        {
+          "x": 650,
+          "y": 126
+        },
+        {
+          "x": 650,
+          "y": 690
+        }
+      ]
+    },
+    {
+      "id": "e17",
+      "points": [
+        {
+          "x": 900,
+          "y": 126
+        },
+        {
+          "x": 900,
+          "y": 690
+        }
+      ]
+    },
+    {
+      "id": "e20",
+      "points": [
+        {
+          "x": 150,
+          "y": 192
+        },
+        {
+          "x": 395,
+          "y": 192
+        }
+      ]
+    },
+    {
+      "id": "e22",
+      "points": [
+        {
+          "x": 405,
+          "y": 234
+        },
+        {
+          "x": 645,
+          "y": 234
+        }
+      ]
+    },
+    {
+      "id": "e24",
+      "points": [
+        {
+          "x": 655,
+          "y": 276
+        },
+        {
+          "x": 900,
+          "y": 276
+        }
+      ]
+    },
+    {
+      "id": "e26",
+      "points": [
+        {
+          "x": 900,
+          "y": 318
+        },
+        {
+          "x": 655,
+          "y": 318
+        }
+      ]
+    },
+    {
+      "id": "e28",
+      "points": [
+        {
+          "x": 655,
+          "y": 410
+        },
+        {
+          "x": 900,
+          "y": 410
+        }
+      ]
+    },
+    {
+      "id": "e30",
+      "points": [
+        {
+          "x": 900,
+          "y": 452
+        },
+        {
+          "x": 655,
+          "y": 452
+        }
+      ]
+    },
+    {
+      "id": "e32",
+      "points": [
+        {
+          "x": 655,
+          "y": 534
+        },
+        {
+          "x": 686,
+          "y": 534
+        },
+        {
+          "x": 686,
+          "y": 554
+        },
+        {
+          "x": 655,
+          "y": 554
+        }
+      ]
+    },
+    {
+      "id": "e34",
+      "points": [
+        {
+          "x": 645,
+          "y": 618
+        },
+        {
+          "x": 405,
+          "y": 618
+        }
+      ]
+    },
+    {
+      "id": "e36",
+      "points": [
+        {
+          "x": 395,
+          "y": 660
+        },
+        {
+          "x": 150,
+          "y": 660
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": "v1",
+      "text": "<b>02 Alternatives and a shared reply</b>",
+      "x": 32,
+      "y": 18,
+      "width": 356,
+      "height": 26
+    },
+    {
+      "id": "v2",
+      "text": "<b>alt</b>",
+      "x": 60.5,
+      "y": 346,
+      "width": 15,
+      "height": 16
+    },
+    {
+      "id": "v3",
+      "text": "[available]",
+      "x": 106,
+      "y": 351,
+      "width": 59,
+      "height": 16
+    },
+    {
+      "id": "v5",
+      "text": "[unavailable]",
+      "x": 52,
+      "y": 479,
+      "width": 73,
+      "height": 16
+    },
+    {
+      "id": "v7",
+      "text": "<b>Customer</b>",
+      "x": 122,
+      "y": 94,
+      "width": 56,
+      "height": 14
+    },
+    {
+      "id": "v10",
+      "text": "«boundary»<br><b>Web</b>",
+      "x": 368.5,
+      "y": 94,
+      "width": 63,
+      "height": 29
+    },
+    {
+      "id": "v13",
+      "text": "«control»<br><b>Orders service</b>",
+      "x": 608,
+      "y": 94,
+      "width": 84,
+      "height": 29
+    },
+    {
+      "id": "v16",
+      "text": "«entity: database»<br><b>Orders database</b>",
+      "x": 851,
+      "y": 94,
+      "width": 98,
+      "height": 29
+    },
+    {
+      "id": "v21",
+      "text": "1. place order",
+      "x": 235,
+      "y": 170,
+      "width": 80,
+      "height": 16
+    },
+    {
+      "id": "v23",
+      "text": "2. create order",
+      "x": 482.5,
+      "y": 212,
+      "width": 85,
+      "height": 16
+    },
+    {
+      "id": "v25",
+      "text": "3. check availability",
+      "x": 719,
+      "y": 254,
+      "width": 112,
+      "height": 16
+    },
+    {
+      "id": "v27",
+      "text": "4. availability",
+      "x": 738,
+      "y": 296,
+      "width": 74,
+      "height": 16
+    },
+    {
+      "id": "v29",
+      "text": "5. save order and outbox row",
+      "x": 691,
+      "y": 388,
+      "width": 168,
+      "height": 16
+    },
+    {
+      "id": "v31",
+      "text": "6. saved",
+      "x": 750.5,
+      "y": 430,
+      "width": 49,
+      "height": 16
+    },
+    {
+      "id": "v33",
+      "text": "7. prepare rejection",
+      "x": 738,
+      "y": 531,
+      "width": 112,
+      "height": 16
+    },
+    {
+      "id": "v35",
+      "text": "8. order result",
+      "x": 485,
+      "y": 596,
+      "width": 80,
+      "height": 16
+    },
+    {
+      "id": "v37",
+      "text": "9. show result",
+      "x": 235,
+      "y": 638,
+      "width": 80,
+      "height": 16
+    },
+    {
+      "id": "v38",
+      "text": "Filled arrow: synchronous call · open solid: asynchronous message · dashed: reply",
+      "x": 32,
+      "y": 711,
+      "width": 438,
+      "height": 14
+    }
+  ],
+  "pageIndex": 2,
+  "pageId": "order-alternatives",
+  "pageName": "02 Alternatives and a shared reply",
+  "tool": {
+    "version": "0.1.0",
+    "sha256": "cc2dd7a9f101dc9b598bcf06bc7181fe6980ff164c18a29de34f9da4d62098a2",
+    "files": 7
+  },
+  "drawioCommit": "17b367b91dbab91804f852645788d7ffb46dcb79",
+  "viewerSha256": "15777571ef7c042b2a4a6c6d29052f416fbaaaae5dcf868521c4a3a75f2147d8",
+  "textMode": "preserve",
+  "flattenedLabels": [],
+  "svgSha256": "02d5cdc3e7689abd562738aada070c31b980951b403382d958c2ca41b80cba63"
+}

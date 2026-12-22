@@ -1,0 +1,527 @@
+{
+  "sourceSha256": "29ca38db8fab1432e78c4fd866aeaca19cf589dd9842f3c56ad525b31782894d",
+  "cells": 39,
+  "bounds": {
+    "x": 30,
+    "y": 14,
+    "width": 1050,
+    "height": 753
+  },
+  "missingShapes": [],
+  "vertices": [
+    {
+      "id": "v1",
+      "x": 30,
+      "y": 14,
+      "width": 1050,
+      "height": 34
+    },
+    {
+      "id": "v2",
+      "x": 40,
+      "y": 216,
+      "width": 970,
+      "height": 486
+    },
+    {
+      "id": "v3",
+      "x": 104,
+      "y": 218,
+      "width": 900,
+      "height": 20
+    },
+    {
+      "id": "v4",
+      "x": 56,
+      "y": 392,
+      "width": 938,
+      "height": 250
+    },
+    {
+      "id": "v5",
+      "x": 120,
+      "y": 394,
+      "width": 868,
+      "height": 20
+    },
+    {
+      "id": "v7",
+      "x": 66,
+      "y": 538,
+      "width": 420,
+      "height": 18
+    },
+    {
+      "id": "v8",
+      "x": 133,
+      "y": 52,
+      "width": 34,
+      "height": 34
+    },
+    {
+      "id": "v9",
+      "x": 40,
+      "y": 87,
+      "width": 220,
+      "height": 32
+    },
+    {
+      "id": "v11",
+      "x": 373,
+      "y": 52,
+      "width": 54,
+      "height": 34
+    },
+    {
+      "id": "v12",
+      "x": 290,
+      "y": 87,
+      "width": 220,
+      "height": 32
+    },
+    {
+      "id": "v14",
+      "x": 633,
+      "y": 52,
+      "width": 34,
+      "height": 34
+    },
+    {
+      "id": "v15",
+      "x": 540,
+      "y": 87,
+      "width": 220,
+      "height": 32
+    },
+    {
+      "id": "v17",
+      "x": 883,
+      "y": 52,
+      "width": 34,
+      "height": 34
+    },
+    {
+      "id": "v18",
+      "x": 790,
+      "y": 87,
+      "width": 220,
+      "height": 32
+    },
+    {
+      "id": "v20",
+      "x": 645,
+      "y": 284,
+      "width": 10,
+      "height": 404
+    },
+    {
+      "id": "v22",
+      "x": 154,
+      "y": 173,
+      "width": 242,
+      "height": 16
+    },
+    {
+      "id": "v24",
+      "x": 404,
+      "y": 265,
+      "width": 242,
+      "height": 16
+    },
+    {
+      "id": "v26",
+      "x": 654,
+      "y": 307,
+      "width": 242,
+      "height": 16
+    },
+    {
+      "id": "v28",
+      "x": 654,
+      "y": 349,
+      "width": 242,
+      "height": 16
+    },
+    {
+      "id": "v30",
+      "x": 654,
+      "y": 441,
+      "width": 242,
+      "height": 32
+    },
+    {
+      "id": "v32",
+      "x": 654,
+      "y": 499,
+      "width": 242,
+      "height": 16
+    },
+    {
+      "id": "v34",
+      "x": 694,
+      "y": 592,
+      "width": 200,
+      "height": 24
+    },
+    {
+      "id": "v36",
+      "x": 404,
+      "y": 665,
+      "width": 242,
+      "height": 16
+    },
+    {
+      "id": "v37",
+      "x": 30,
+      "y": 746,
+      "width": 1050,
+      "height": 20
+    }
+  ],
+  "edges": [
+    {
+      "id": "e6",
+      "points": [
+        {
+          "x": 56,
+          "y": 536
+        },
+        {
+          "x": 994,
+          "y": 536
+        }
+      ]
+    },
+    {
+      "id": "e10",
+      "points": [
+        {
+          "x": 150,
+          "y": 126
+        },
+        {
+          "x": 150,
+          "y": 732
+        }
+      ]
+    },
+    {
+      "id": "e13",
+      "points": [
+        {
+          "x": 400,
+          "y": 126
+        },
+        {
+          "x": 400,
+          "y": 732
+        }
+      ]
+    },
+    {
+      "id": "e16",
+      "points": [
+        {
+          "x": 650,
+          "y": 126
+        },
+        {
+          "x": 650,
+          "y": 732
+        }
+      ]
+    },
+    {
+      "id": "e19",
+      "points": [
+        {
+          "x": 900,
+          "y": 126
+        },
+        {
+          "x": 900,
+          "y": 732
+        }
+      ]
+    },
+    {
+      "id": "e21",
+      "points": [
+        {
+          "x": 150,
+          "y": 192
+        },
+        {
+          "x": 400,
+          "y": 192
+        }
+      ]
+    },
+    {
+      "id": "e23",
+      "points": [
+        {
+          "x": 400,
+          "y": 284
+        },
+        {
+          "x": 645,
+          "y": 284
+        }
+      ]
+    },
+    {
+      "id": "e25",
+      "points": [
+        {
+          "x": 655,
+          "y": 326
+        },
+        {
+          "x": 900,
+          "y": 326
+        }
+      ]
+    },
+    {
+      "id": "e27",
+      "points": [
+        {
+          "x": 900,
+          "y": 368
+        },
+        {
+          "x": 655,
+          "y": 368
+        }
+      ]
+    },
+    {
+      "id": "e29",
+      "points": [
+        {
+          "x": 655,
+          "y": 476
+        },
+        {
+          "x": 900,
+          "y": 476
+        }
+      ]
+    },
+    {
+      "id": "e31",
+      "points": [
+        {
+          "x": 900,
+          "y": 518
+        },
+        {
+          "x": 655,
+          "y": 518
+        }
+      ]
+    },
+    {
+      "id": "e33",
+      "points": [
+        {
+          "x": 655,
+          "y": 600
+        },
+        {
+          "x": 686,
+          "y": 600
+        },
+        {
+          "x": 686,
+          "y": 620
+        },
+        {
+          "x": 655,
+          "y": 620
+        }
+      ]
+    },
+    {
+      "id": "e35",
+      "points": [
+        {
+          "x": 645,
+          "y": 684
+        },
+        {
+          "x": 400,
+          "y": 684
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": "v1",
+      "text": "<b>03 Asynchronous delivery and deduplication</b>",
+      "x": 32,
+      "y": 18,
+      "width": 467,
+      "height": 26
+    },
+    {
+      "id": "v2",
+      "text": "<b>loop</b>",
+      "x": 54.5,
+      "y": 220,
+      "width": 27,
+      "height": 16
+    },
+    {
+      "id": "v3",
+      "text": "[delivery attempts]",
+      "x": 106,
+      "y": 225,
+      "width": 106,
+      "height": 16
+    },
+    {
+      "id": "v4",
+      "text": "<b>alt</b>",
+      "x": 76.5,
+      "y": 396,
+      "width": 15,
+      "height": 16
+    },
+    {
+      "id": "v5",
+      "text": "[new event]",
+      "x": 122,
+      "y": 401,
+      "width": 67,
+      "height": 16
+    },
+    {
+      "id": "v7",
+      "text": "[duplicate]",
+      "x": 68,
+      "y": 545,
+      "width": 59,
+      "height": 16
+    },
+    {
+      "id": "v9",
+      "text": "«control»<br><b>Outbox relay</b>",
+      "x": 113.5,
+      "y": 94,
+      "width": 73,
+      "height": 29
+    },
+    {
+      "id": "v12",
+      "text": "«message broker»<br><b>Broker</b>",
+      "x": 350.5,
+      "y": 94,
+      "width": 99,
+      "height": 29
+    },
+    {
+      "id": "v15",
+      "text": "«control»<br><b>Notifications</b>",
+      "x": 613.5,
+      "y": 94,
+      "width": 73,
+      "height": 29
+    },
+    {
+      "id": "v18",
+      "text": "«entity: database»<br><b>Notifications DB</b>",
+      "x": 851,
+      "y": 94,
+      "width": 98,
+      "height": 29
+    },
+    {
+      "id": "v22",
+      "text": "1. publish OrderCreated",
+      "x": 205.5,
+      "y": 170,
+      "width": 139,
+      "height": 16
+    },
+    {
+      "id": "v24",
+      "text": "2. deliver event",
+      "x": 481,
+      "y": 262,
+      "width": 88,
+      "height": 16
+    },
+    {
+      "id": "v26",
+      "text": "3. query processed event ID",
+      "x": 693.5,
+      "y": 304,
+      "width": 163,
+      "height": 16
+    },
+    {
+      "id": "v28",
+      "text": "4. previously processed?",
+      "x": 703,
+      "y": 346,
+      "width": 144,
+      "height": 16
+    },
+    {
+      "id": "v30",
+      "text": "5. store notification and processed<br>ID",
+      "x": 676,
+      "y": 439,
+      "width": 198,
+      "height": 31
+    },
+    {
+      "id": "v32",
+      "text": "6. committed",
+      "x": 738,
+      "y": 496,
+      "width": 74,
+      "height": 16
+    },
+    {
+      "id": "v34",
+      "text": "7. skip repeated work",
+      "x": 732,
+      "y": 597,
+      "width": 124,
+      "height": 16
+    },
+    {
+      "id": "v36",
+      "text": "8. acknowledge after processing",
+      "x": 432,
+      "y": 662,
+      "width": 186,
+      "height": 16
+    },
+    {
+      "id": "v37",
+      "text": "Filled arrow: synchronous call · open solid: asynchronous message · dashed: reply",
+      "x": 32,
+      "y": 753,
+      "width": 438,
+      "height": 14
+    }
+  ],
+  "pageIndex": 3,
+  "pageId": "asynchronous-delivery",
+  "pageName": "03 Asynchronous delivery and deduplication",
+  "tool": {
+    "version": "0.1.0",
+    "sha256": "cc2dd7a9f101dc9b598bcf06bc7181fe6980ff164c18a29de34f9da4d62098a2",
+    "files": 7
+  },
+  "drawioCommit": "17b367b91dbab91804f852645788d7ffb46dcb79",
+  "viewerSha256": "15777571ef7c042b2a4a6c6d29052f416fbaaaae5dcf868521c4a3a75f2147d8",
+  "textMode": "preserve",
+  "flattenedLabels": [],
+  "svgSha256": "046a79de23eff850db960ec5b3d2fb2d5625f5bed6a1767b6ef0e9ea5734cbd4"
+}

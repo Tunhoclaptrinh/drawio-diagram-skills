@@ -1,0 +1,38 @@
+{
+  "source": "assets/examples.drawio",
+  "sourceSha256": "29ca38db8fab1432e78c4fd866aeaca19cf589dd9842f3c56ad525b31782894d",
+  "tool": {
+    "version": "0.1.0",
+    "sha256": "cc2dd7a9f101dc9b598bcf06bc7181fe6980ff164c18a29de34f9da4d62098a2",
+    "files": 7
+  },
+  "drawioCommit": "17b367b91dbab91804f852645788d7ffb46dcb79",
+  "viewerSha256": "15777571ef7c042b2a4a6c6d29052f416fbaaaae5dcf868521c4a3a75f2147d8",
+  "textMode": "preserve",
+  "pages": [
+    {
+      "index": 1,
+      "id": "example-borrow",
+      "name": "01 Lookup and result",
+      "stem": "01-01-lookup-and-result",
+      "svg": "01-01-lookup-and-result.svg",
+      "png": "01-01-lookup-and-result.png"
+    },
+    {
+      "index": 2,
+      "id": "order-alternatives",
+      "name": "02 Alternatives and a shared reply",
+      "stem": "02-02-alternatives-and-a-shared-reply",
+      "svg": "02-02-alternatives-and-a-shared-reply.svg",
+      "png": "02-02-alternatives-and-a-shared-reply.png"
+    },
+    {
+      "index": 3,
+      "id": "asynchronous-delivery",
+      "name": "03 Asynchronous delivery and deduplication",
+      "stem": "03-03-asynchronous-delivery-and-deduplication",
+      "svg": "03-03-asynchronous-delivery-and-deduplication.svg",
+      "png": "03-03-asynchronous-delivery-and-deduplication.png"
+    }
+  ]
+}

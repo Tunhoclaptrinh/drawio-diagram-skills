@@ -1,0 +1,382 @@
+{
+  "sourceSha256": "29ca38db8fab1432e78c4fd866aeaca19cf589dd9842f3c56ad525b31782894d",
+  "cells": 30,
+  "bounds": {
+    "x": 30,
+    "y": 14,
+    "width": 1050,
+    "height": 453
+  },
+  "missingShapes": [],
+  "vertices": [
+    {
+      "id": "v1",
+      "x": 30,
+      "y": 14,
+      "width": 1050,
+      "height": 34
+    },
+    {
+      "id": "v2",
+      "x": 139,
+      "y": 52,
+      "width": 22,
+      "height": 34
+    },
+    {
+      "id": "v3",
+      "x": 40,
+      "y": 87,
+      "width": 220,
+      "height": 32
+    },
+    {
+      "id": "v5",
+      "x": 377,
+      "y": 52,
+      "width": 46,
+      "height": 34
+    },
+    {
+      "id": "v6",
+      "x": 290,
+      "y": 87,
+      "width": 220,
+      "height": 32
+    },
+    {
+      "id": "v8",
+      "x": 633,
+      "y": 52,
+      "width": 34,
+      "height": 34
+    },
+    {
+      "id": "v9",
+      "x": 540,
+      "y": 87,
+      "width": 220,
+      "height": 32
+    },
+    {
+      "id": "v11",
+      "x": 883,
+      "y": 52,
+      "width": 34,
+      "height": 34
+    },
+    {
+      "id": "v12",
+      "x": 790,
+      "y": 87,
+      "width": 220,
+      "height": 32
+    },
+    {
+      "id": "v14",
+      "x": 395,
+      "y": 192,
+      "width": 10,
+      "height": 214
+    },
+    {
+      "id": "v15",
+      "x": 645,
+      "y": 234,
+      "width": 10,
+      "height": 130
+    },
+    {
+      "id": "v17",
+      "x": 154,
+      "y": 173,
+      "width": 242,
+      "height": 16
+    },
+    {
+      "id": "v19",
+      "x": 404,
+      "y": 215,
+      "width": 242,
+      "height": 16
+    },
+    {
+      "id": "v21",
+      "x": 654,
+      "y": 257,
+      "width": 242,
+      "height": 16
+    },
+    {
+      "id": "v23",
+      "x": 654,
+      "y": 299,
+      "width": 242,
+      "height": 16
+    },
+    {
+      "id": "v25",
+      "x": 404,
+      "y": 341,
+      "width": 242,
+      "height": 16
+    },
+    {
+      "id": "v27",
+      "x": 154,
+      "y": 383,
+      "width": 242,
+      "height": 16
+    },
+    {
+      "id": "v28",
+      "x": 30,
+      "y": 446,
+      "width": 1050,
+      "height": 20
+    }
+  ],
+  "edges": [
+    {
+      "id": "e4",
+      "points": [
+        {
+          "x": 150,
+          "y": 126
+        },
+        {
+          "x": 150,
+          "y": 432
+        }
+      ]
+    },
+    {
+      "id": "e7",
+      "points": [
+        {
+          "x": 400,
+          "y": 126
+        },
+        {
+          "x": 400,
+          "y": 432
+        }
+      ]
+    },
+    {
+      "id": "e10",
+      "points": [
+        {
+          "x": 650,
+          "y": 126
+        },
+        {
+          "x": 650,
+          "y": 432
+        }
+      ]
+    },
+    {
+      "id": "e13",
+      "points": [
+        {
+          "x": 900,
+          "y": 126
+        },
+        {
+          "x": 900,
+          "y": 432
+        }
+      ]
+    },
+    {
+      "id": "e16",
+      "points": [
+        {
+          "x": 150,
+          "y": 192
+        },
+        {
+          "x": 395,
+          "y": 192
+        }
+      ]
+    },
+    {
+      "id": "e18",
+      "points": [
+        {
+          "x": 405,
+          "y": 234
+        },
+        {
+          "x": 645,
+          "y": 234
+        }
+      ]
+    },
+    {
+      "id": "e20",
+      "points": [
+        {
+          "x": 655,
+          "y": 276
+        },
+        {
+          "x": 900,
+          "y": 276
+        }
+      ]
+    },
+    {
+      "id": "e22",
+      "points": [
+        {
+          "x": 900,
+          "y": 318
+        },
+        {
+          "x": 655,
+          "y": 318
+        }
+      ]
+    },
+    {
+      "id": "e24",
+      "points": [
+        {
+          "x": 645,
+          "y": 360
+        },
+        {
+          "x": 405,
+          "y": 360
+        }
+      ]
+    },
+    {
+      "id": "e26",
+      "points": [
+        {
+          "x": 395,
+          "y": 402
+        },
+        {
+          "x": 150,
+          "y": 402
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": "v1",
+      "text": "<b>01 Lookup and result</b>",
+      "x": 32,
+      "y": 18,
+      "width": 221,
+      "height": 26
+    },
+    {
+      "id": "v3",
+      "text": "<b>Reader</b>",
+      "x": 129.5,
+      "y": 94,
+      "width": 41,
+      "height": 14
+    },
+    {
+      "id": "v6",
+      "text": "«boundary»<br><b>Web</b>",
+      "x": 368.5,
+      "y": 94,
+      "width": 63,
+      "height": 29
+    },
+    {
+      "id": "v9",
+      "text": "«control»<br><b>Catalog service</b>",
+      "x": 605.5,
+      "y": 94,
+      "width": 89,
+      "height": 29
+    },
+    {
+      "id": "v12",
+      "text": "«entity: database»<br><b>Catalog database</b>",
+      "x": 850.5,
+      "y": 94,
+      "width": 99,
+      "height": 29
+    },
+    {
+      "id": "v17",
+      "text": "1. search for a book",
+      "x": 217.5,
+      "y": 170,
+      "width": 115,
+      "height": 16
+    },
+    {
+      "id": "v19",
+      "text": "2. query catalog",
+      "x": 478.5,
+      "y": 212,
+      "width": 93,
+      "height": 16
+    },
+    {
+      "id": "v21",
+      "text": "3. find matching titles",
+      "x": 714,
+      "y": 254,
+      "width": 122,
+      "height": 16
+    },
+    {
+      "id": "v23",
+      "text": "4. matches",
+      "x": 743,
+      "y": 296,
+      "width": 64,
+      "height": 16
+    },
+    {
+      "id": "v25",
+      "text": "5. search result",
+      "x": 480.5,
+      "y": 338,
+      "width": 89,
+      "height": 16
+    },
+    {
+      "id": "v27",
+      "text": "6. show result",
+      "x": 235,
+      "y": 380,
+      "width": 80,
+      "height": 16
+    },
+    {
+      "id": "v28",
+      "text": "Filled arrow: synchronous call · open solid: asynchronous message · dashed: reply",
+      "x": 32,
+      "y": 453,
+      "width": 438,
+      "height": 14
+    }
+  ],
+  "pageIndex": 1,
+  "pageId": "example-borrow",
+  "pageName": "01 Lookup and result",
+  "tool": {
+    "version": "0.1.0",
+    "sha256": "cc2dd7a9f101dc9b598bcf06bc7181fe6980ff164c18a29de34f9da4d62098a2",
+    "files": 7
+  },
+  "drawioCommit": "17b367b91dbab91804f852645788d7ffb46dcb79",
+  "viewerSha256": "15777571ef7c042b2a4a6c6d29052f416fbaaaae5dcf868521c4a3a75f2147d8",
+  "textMode": "preserve",
+  "flattenedLabels": [],
+  "svgSha256": "288c40e94cf7ee93f6b89e3c1c1439ca4300e2749701f8eba487c96b571a0047"
+}

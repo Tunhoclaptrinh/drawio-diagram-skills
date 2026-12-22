@@ -1,0 +1,4 @@
+interface:
+  display_name: "Draw.io · UML sequence / BCE"
+  short_description: "Vẽ sequence, BCE, lời gọi và nhánh tương tác"
+  default_prompt: "Use $sequence-drawio to model the supplied source, create an editable draw.io diagram, export previews and explain the checks performed."

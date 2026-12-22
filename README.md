@@ -1,94 +1,64 @@
 # drawio-diagram-skills
 
-[![Skills CI](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/actions/workflows/ci.yml)
-[![Pages](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/actions/workflows/pages.yml/badge.svg)](https://tunhoclaptrinh.github.io/drawio-diagram-skills/)
-[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+[![Skills CI](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/actions/workflows/ci.yml) · [Live gallery](https://tunhoclaptrinh.github.io/drawio-diagram-skills/) · [Releases](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases) · **English** / [Tiếng Việt](README.vi.md)
 
-**English** · [Tiếng Việt](README.vi.md)
+Six independent skill packages for editable native draw.io diagrams. Install one folder: its agent instructions, examples, PNG/SVG previews, renderer, checks, tests and packaging tool are all included. **No sibling skill is required.**
 
-Agent skills that help an AI agent (Claude Code and other agents that read `SKILL.md`) **analyse a business process, model it and review it in draw.io**. The output is an editable `.drawio` file, PNG/SVG/PDF renderings produced by the real draw.io renderer, notation and layout checks, and a written explanation. Priorities: correct business logic → correct notation → readable layout → colour.
+## Pick a package
 
-Most guides and examples are written in Vietnamese; the tooling, `SKILL.md` and the notation references are in English.
+| Skill | Scope | Version |
+|---|---|---|
+| [bpmn-drawio](skills/bpmn-drawio/README.md) | BPMN process/collaboration | `1.0.0-rc.3` |
+| [usecase-drawio](skills/usecase-drawio/README.md) | UML use case | `0.1.0` |
+| [state-drawio](skills/state-drawio/README.md) | State machine / derived-state view | `0.1.0` |
+| [cfg-drawio](skills/cfg-drawio/README.md) | Source-code control-flow graph | `0.1.0` |
+| [architecture-drawio](skills/architecture-drawio/README.md) | Software architecture | `0.1.0` |
+| [sequence-drawio](skills/sequence-drawio/README.md) | UML sequence / BCE | `0.1.0` |
 
-## Skills
+This repository is the development workshop and release catalog. It is not a runtime dependency. Each package has a detailed Vietnamese README, notation/modeling notes, worked examples with assumptions, CLI commands and explicit limitations. The agent instructions and tools are in English.
 
-| Skill | Diagram type | Version | Status |
-|---|---|---|---|
-| [bpmn-drawio](skills/bpmn-drawio/README.md) | BPMN 2.0.2 Process / Collaboration | `1.0.0-rc.2` | Pre-release for trial and feedback |
-| [drawio-diagrams](skills/drawio-diagrams/README.md) | Use case / state / CFG / architecture | `0.1.1` | Released |
-| [uml-drawio](skills/uml-drawio/README.md) | UML sequence / BCE | `0.1.2` | Released |
+## Install only what you need
 
-Each skill lives in `skills/<name>/` with its own version, tests and ZIP package. The sequence and general modeling skills are now available; ERD and dedicated C4 tooling remain planned; they will follow the same `skills/<type>-drawio/` layout.
+1. Download the chosen skill's ZIP and SHA256 file from Releases; verify the hash and extract it.
+2. Copy the folder named after the skill into `~/.codex/skills/` for Codex or `~/.claude/skills/` for Claude Code.
+3. Follow the README inside that folder. You do not need the other five skills or this workshop.
 
-![BPMN example: interlibrary loan, colour variant](examples/bpmn/interlibrary-loan/color/interlibrary-loan.png)
+Examples: `$usecase-drawio` for actor goals, `$cfg-drawio` for source-code control flow, `$sequence-drawio` for an interaction. [Migration from the former broad identifiers](docs/migration.md).
 
-## What the BPMN skill checks
+## Worked examples
 
-- Event triggers/results by position (OMG BPMN 2.0.2 tables 10.84–10.93): top-level start, subprocess start, event-subprocess start, catch, throw, boundary, end.
-- Message flows by catch/throw direction; boundary events need an outgoing flow; Link pairs; gateways must split or merge; sequence flows stay inside one pool and scope.
-- The colour variant differs from the normal variant only in colour; hidden strokes/text and low-contrast markers are rejected.
-- Layout on rendered geometry: label overflow, labels leaving a lane, labels on a border, connectors crossing labels, overlapping connectors.
+- **BPMN:** monochrome and color versions of one reservation process, plus advanced patterns and a coverage matrix.
+- **Use case:** actor goals; mandatory include and conditional extend with correct dependency directions.
+- **State:** order lifecycle and a dispute projection derived from history.
+- **CFG:** if/else, a loop and short-circuit operands, with source mappings and scoped CC calculations.
+- **Architecture:** synchronous request dependencies and an outbox/consumer model with data ownership.
+- **Sequence:** calls/replies, alternatives, and asynchronous redelivery with deduplication.
 
-Checks are selective. They are not a full BPMN validator, an execution engine or OMG certification, and passing them is not a business validation. See the [coverage matrix](skills/bpmn-drawio/references/coverage.md).
+Fourteen example pages are rendered with the real viewer and visually reviewed. They are explicitly illustrative, not claims about a customer project or executed application tests. Every package includes its own previews for offline reading. [Gallery](https://tunhoclaptrinh.github.io/drawio-diagram-skills/#new-skills) · [Package guide](docs/diagram-guide.md) · [BPMN guide](docs/user-guide.md).
 
-## Documentation
+## Infrastructure requirements
 
-| Document | Contents |
-|---|---|
-| [Interactive Web Documentation](https://tunhoclaptrinh.github.io/drawio-diagram-skills/) | Visual documentation portal, interactive OMG rules matrix, layout diagnostics, and diagram showcases |
-| [User guide](docs/user-guide.md) (Vietnamese) | Installation, prompts for agents, running the tools, reading audit reports, layout findings with pictures, themes, troubleshooting |
-| [Examples](examples/README.md) | 9 example sets: `.drawio` in two variants, PNG/SVG, explanations |
-| [bpmn-drawio README](skills/bpmn-drawio/README.md) · [SKILL.md](skills/bpmn-drawio/SKILL.md) | Design principles, components, sources; agent entry point |
-| [BPMN rules](skills/bpmn-drawio/references/bpmn-rules.md) · [Coverage](skills/bpmn-drawio/references/coverage.md) | Event matrix, connection rules; what is automated and what needs review |
-| [Contributing](CONTRIBUTING.md) · [Releasing](RELEASING.md) · [Changelog](CHANGELOG.md) | Bug reports, new rules and skills; release procedure; version history |
+Python 3.10+ and its standard library. Rendering needs Chrome/Chromium and an external official draw.io checkout; the tested viewer commit is `17b367b91dbab91804f852645788d7ffb46dcb79`. These are infrastructure prerequisites, not sibling skill dependencies. No Docker/Node is needed, no vendor source is bundled, and running a skill does not download software. Each folder includes `scripts/doctor.py`.
 
-The BPMN standard is cited by name with a link to the official [OMG BPMN 2.0.2](https://www.omg.org/spec/BPMN/2.0.2/PDF) publication; the specification PDF is not redistributed here.
+## Verify a single package
 
-## Install
-
-1. Download `bpmn-drawio-<version>-candidate.zip` from **Releases**, verify it against the `.sha256` file and unzip it, keeping the `bpmn-drawio/` folder.
-2. Put the folder where your agent loads skills, for example with Claude Code: `~/.claude/skills/bpmn-drawio/` (all projects) or `.claude/skills/bpmn-drawio/` (one project).
-3. Check the package from the downloaded archive:
-
-   ```bash
-   python3 -B bpmn-drawio/scripts/smoke_package.py bpmn-drawio-1.0.0-rc.2-candidate.zip --report smoke.json
-   ```
-
-You can also clone this repository and copy `skills/bpmn-drawio/`.
-
-## Requirements
-
-- Python 3.10+ (the core uses the standard library only).
-- Chrome or Chromium for rendering SVG/PNG/PDF.
-- A local draw.io source tree supplied by you (not bundled). Tested with commit `17b367b91dbab91804f852645788d7ffb46dcb79` (draw.io 32.5.5):
-
-  ```bash
-  git clone --filter=blob:none https://github.com/jgraph/drawio.git
-  git -C drawio checkout 17b367b91dbab91804f852645788d7ffb46dcb79
-  python3 skills/bpmn-drawio/scripts/doctor.py --drawio-root drawio --output-dir output
-  ```
-
-Tested on Linux. Windows and macOS have not been verified.
-
-## Tests
+From that skill's folder:
 
 ```bash
-python3 -B skills/bpmn-drawio/scripts/run_checks.py
-python3 -B skills/bpmn-drawio/scripts/run_checks.py --render --drawio-root drawio --output-dir output/render --report output/render/checks.json
+python3 -B -m unittest discover -s tests
+python3 scripts/package_skill.py --output-dir output/package
+# Optional: real rendering from an isolated ZIP extraction:
+python3 scripts/package_skill.py --output-dir output/package --drawio-root PATH_TO_DRAWIO
 ```
 
-CI ([workflow](.github/workflows/ci.yml)) runs the fast tests on Python 3.10, 3.12 and 3.14, packages the skill and smoke-tests the extracted ZIP; the rendering job runs on manual dispatch.
+The packager extracts its ZIP into a temporary directory containing exactly one skill, verifies file hashes and runs that skill's tests. With the viewer supplied, it renders using scripts from that extraction. Archives use deterministic timestamps and include a file manifest and a ZIP SHA256.
 
-## Disclaimer
+Workshop orchestration: `python3 tools/package_skills.py --output-dir dist`. CI runs the isolated package checks on Python 3.10/3.12/3.14; a manually dispatched job also renders every package independently.
 
-Not affiliated with or endorsed by OMG, JGraph (draw.io) or Bizagi. The colour profile name `bizagi-inspired` only refers to a presentation style; it is not an official Bizagi palette.
+## Limits and maintenance
 
-## License
+Checks are selective. They are not full UML/BPMN certification, business validation, process soundness, program coverage or performance benchmarks. Read the source and inspect every exported page. Sequence activation inference needs manual review in alternatives. Linux is tested; Windows/macOS have not been fully verified. BPMN rc.3 remains a pre-release.
 
-[Apache-2.0](LICENSE). Copyright 2026 Tunhoclaptrinh — see [NOTICE](NOTICE). Keep LICENSE and NOTICE when redistributing.
+The neutral rendering helpers are deliberately copied into each of the five newer packages to keep them self-contained. A renderer change must be propagated and checked across those copies; there are no cross-skill imports at runtime.
 
-## General and sequence examples
-
-[General modeling skill with inline previews](skills/drawio-diagrams/README.md) · [Sequence skill with inline preview](skills/uml-drawio/README.md) · [Selection and installation guide](docs/diagram-guide.md) · [Online demo gallery](https://tunhoclaptrinh.github.io/drawio-diagram-skills/#new-skills).
-
-96 targeted unit tests across the three skills, extracted-ZIP smoke tests and actual viewer integration. These are not complete UML/BPMN conformance checks or performance benchmarks. Both newer ZIPs contain PNG previews for offline reading.
+[Contributing](CONTRIBUTING.md) · [Releasing](RELEASING.md) · [Changelog](CHANGELOG.md). [Apache-2.0](LICENSE); preserve LICENSE/NOTICE. Not affiliated with or endorsed by OMG, JGraph/draw.io or Bizagi.

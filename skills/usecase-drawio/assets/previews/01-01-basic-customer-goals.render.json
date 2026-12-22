@@ -1,0 +1,153 @@
+{
+  "sourceSha256": "51fa13c65d0490ff5685e2101500762e2c6337f0417b754a5a4b0d10d88e62cf",
+  "cells": 10,
+  "bounds": {
+    "x": 48,
+    "y": 19.5,
+    "width": 662.5,
+    "height": 411
+  },
+  "missingShapes": [],
+  "vertices": [
+    {
+      "id": "sys",
+      "x": 240,
+      "y": 20,
+      "width": 470,
+      "height": 410
+    },
+    {
+      "id": "browse",
+      "x": 325,
+      "y": 85,
+      "width": 300,
+      "height": 70
+    },
+    {
+      "id": "order",
+      "x": 325,
+      "y": 210,
+      "width": 300,
+      "height": 70
+    },
+    {
+      "id": "track",
+      "x": 325,
+      "y": 330,
+      "width": 300,
+      "height": 70
+    },
+    {
+      "id": "a",
+      "x": 50,
+      "y": 170,
+      "width": 65,
+      "height": 105
+    }
+  ],
+  "edges": [
+    {
+      "id": "a-browse",
+      "points": [
+        {
+          "x": 115,
+          "y": 214.00224748266487
+        },
+        {
+          "x": 374.8570854561833,
+          "y": 146.0575951108911
+        }
+      ]
+    },
+    {
+      "id": "a-order",
+      "points": [
+        {
+          "x": 115,
+          "y": 224.38616257375674
+        },
+        {
+          "x": 329.1592905405686,
+          "y": 236.81506222421558
+        }
+      ]
+    },
+    {
+      "id": "a-track",
+      "points": [
+        {
+          "x": 115,
+          "y": 234.30625320775192
+        },
+        {
+          "x": 393.7726891692039,
+          "y": 335.57582107659937
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": "sys",
+      "text": "Online shop",
+      "x": 429,
+      "y": 28.5,
+      "width": 92,
+      "height": 19
+    },
+    {
+      "id": "browse",
+      "text": "Browse catalog",
+      "x": 420.5,
+      "y": 110.5,
+      "width": 109,
+      "height": 19
+    },
+    {
+      "id": "order",
+      "text": "Place order",
+      "x": 434,
+      "y": 235.5,
+      "width": 82,
+      "height": 19
+    },
+    {
+      "id": "track",
+      "text": "Track order",
+      "x": 434.5,
+      "y": 355.5,
+      "width": 81,
+      "height": 19
+    },
+    {
+      "id": "a",
+      "text": "Customer",
+      "x": 48,
+      "y": 282,
+      "width": 69,
+      "height": 19
+    }
+  ],
+  "pageIndex": 1,
+  "pageId": "01 Basic customer goals",
+  "pageName": "01 Basic customer goals",
+  "tool": {
+    "version": "0.1.0",
+    "sha256": "268b7f708aeebb20efc0b1340be49bebeb50faf8d569ddc21259f1c84e378bb1",
+    "files": 6
+  },
+  "drawioCommit": "17b367b91dbab91804f852645788d7ffb46dcb79",
+  "viewerSha256": "15777571ef7c042b2a4a6c6d29052f416fbaaaae5dcf868521c4a3a75f2147d8",
+  "textMode": "plain",
+  "flattenedLabels": [
+    "sys",
+    "a",
+    "browse",
+    "a-browse",
+    "order",
+    "a-order",
+    "track",
+    "a-track"
+  ],
+  "svgSha256": "6b9894970dd1a8fb5af904fa4954d637f176bd2a8d6db16b12b99c31ef8a0b76"
+}

@@ -1,0 +1,22 @@
+{
+  "source": "assets/example-equipment-reservation.drawio",
+  "sourceSha256": "c10ce69e05bb99b5be20816170b196a5c0246daa838d19d2ad392e940e2df62c",
+  "tool": {
+    "version": "1.0.0-rc.3",
+    "sha256": "d293dc46a105fe3c9898aea0e24269ffb501a79e8ad365ed04c4b97764f9edce",
+    "files": 17
+  },
+  "drawioCommit": "17b367b91dbab91804f852645788d7ffb46dcb79",
+  "viewerSha256": "15777571ef7c042b2a4a6c6d29052f416fbaaaae5dcf868521c4a3a75f2147d8",
+  "textMode": "plain",
+  "pages": [
+    {
+      "index": 1,
+      "id": "reservation",
+      "name": "Đặt trước thiết bị dùng chung",
+      "stem": "01-dat-truoc-thiet-bi-dung-chung",
+      "svg": "01-dat-truoc-thiet-bi-dung-chung.svg",
+      "png": "01-dat-truoc-thiet-bi-dung-chung.png"
+    }
+  ]
+}

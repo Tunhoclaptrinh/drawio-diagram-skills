@@ -1,0 +1,22 @@
+{
+  "source": "assets/example-equipment-reservation-color.drawio",
+  "sourceSha256": "25c9cc0744871342dfbaccc53180fe6da7e50765f6da9c2a218b44ff09fdda9c",
+  "tool": {
+    "version": "1.0.0-rc.3",
+    "sha256": "d293dc46a105fe3c9898aea0e24269ffb501a79e8ad365ed04c4b97764f9edce",
+    "files": 17
+  },
+  "drawioCommit": "17b367b91dbab91804f852645788d7ffb46dcb79",
+  "viewerSha256": "15777571ef7c042b2a4a6c6d29052f416fbaaaae5dcf868521c4a3a75f2147d8",
+  "textMode": "plain",
+  "pages": [
+    {
+      "index": 1,
+      "id": "reservation",
+      "name": "Đặt trước thiết bị dùng chung",
+      "stem": "01-dat-truoc-thiet-bi-dung-chung",
+      "svg": "01-dat-truoc-thiet-bi-dung-chung.svg",
+      "png": "01-dat-truoc-thiet-bi-dung-chung.png"
+    }
+  ]
+}

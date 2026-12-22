@@ -1,0 +1,19 @@
+%% title: 03 Asynchronous delivery and deduplication
+sequenceDiagram
+participant R as Outbox relay <<control>>
+participant Q as Broker <<queue>>
+participant N as Notifications <<control>>
+participant D as Notifications DB <<database>>
+R-)Q: publish OrderCreated
+loop delivery attempts
+Q-)N: deliver event
+N->>D: query processed event ID
+D-->>N: previously processed?
+alt new event
+N->>D: store notification and processed ID
+D-->>N: committed
+else duplicate
+N->>N: skip repeated work
+end
+N-)Q: acknowledge after processing
+end

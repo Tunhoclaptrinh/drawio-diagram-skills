@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="01 Synchronous request" id="01 Synchronous request">
+    <mxGraphModel page="1" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ui" value="Web UI" vertex="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#172b42;strokeColor=#334155;rounded=1;fillColor=#dcfce7;">
+          <mxGeometry as="geometry" x="30" y="70" width="190" height="80" />
+        </mxCell>
+        <mxCell id="api" value="API gateway" vertex="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#172b42;strokeColor=#334155;rounded=1;fillColor=#dbeafe;">
+          <mxGeometry as="geometry" x="320" y="70" width="190" height="80" />
+        </mxCell>
+        <mxCell id="svc" value="Orders service" vertex="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#172b42;strokeColor=#334155;rounded=1;fillColor=#ede9fe;">
+          <mxGeometry as="geometry" x="610" y="70" width="190" height="80" />
+        </mxCell>
+        <mxCell id="db" value="Orders database" vertex="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#172b42;strokeColor=#334155;rounded=1;fillColor=#f1f5f9;">
+          <mxGeometry as="geometry" x="610" y="270" width="190" height="80" />
+        </mxCell>
+        <mxCell id="http1" value="HTTPS" edge="1" parent="1" source="ui" target="api" style="html=1;fontFamily=Arial;fontSize=14;endArrow=block;endFill=1;strokeColor=#334155;labelBackgroundColor=#ffffff;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="http2" value="HTTP" edge="1" parent="1" source="api" target="svc" style="html=1;fontFamily=Arial;fontSize=14;endArrow=block;endFill=1;strokeColor=#334155;labelBackgroundColor=#ffffff;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="sql" value="SQL" edge="1" parent="1" source="svc" target="db" style="html=1;fontFamily=Arial;fontSize=14;endArrow=block;endFill=1;strokeColor=#334155;labelBackgroundColor=#ffffff;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="note" value="Logical dependency view; response paths omitted. This does not establish a deployment topology or runtime health." vertex="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#172b42;strokeColor=#334155;text;strokeColor=none;fillColor=none;align=left;">
+          <mxGeometry as="geometry" x="30" y="430" width="770" height="70" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="02 Outbox and asynchronous consumer" id="02 Outbox and asynchronous consumer">
+    <mxGraphModel page="1" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="orders" value="Orders ownership boundary" vertex="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#172b42;strokeColor=#334155;swimlane;startSize=36;fillColor=#eff6ff;">
+          <mxGeometry as="geometry" x="30" y="30" width="330" height="470" />
+        </mxCell>
+        <mxCell id="o-svc" value="Orders service" vertex="1" parent="orders" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#172b42;strokeColor=#334155;rounded=1;fillColor=#dbeafe;">
+          <mxGeometry as="geometry" x="50" y="65" width="230" height="70" />
+        </mxCell>
+        <mxCell id="o-db" value="Orders DB + outbox" vertex="1" parent="orders" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#172b42;strokeColor=#334155;rounded=1;fillColor=#f1f5f9;">
+          <mxGeometry as="geometry" x="50" y="210" width="230" height="70" />
+        </mxCell>
+        <mxCell id="relay" value="Outbox relay" vertex="1" parent="orders" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#172b42;strokeColor=#334155;rounded=1;fillColor=#fef3c7;">
+          <mxGeometry as="geometry" x="50" y="355" width="230" height="70" />
+        </mxCell>
+        <mxCell id="write" value="one local transaction" edge="1" parent="1" source="o-svc" target="o-db" style="html=1;fontFamily=Arial;fontSize=14;endArrow=block;endFill=1;strokeColor=#334155;labelBackgroundColor=#ffffff;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="read" value="pending event rows" edge="1" parent="1" source="o-db" target="relay" style="html=1;fontFamily=Arial;fontSize=14;endArrow=block;endFill=1;strokeColor=#334155;labelBackgroundColor=#ffffff;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="bus" value="Message broker" vertex="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#172b42;strokeColor=#334155;rounded=1;fillColor=#fef3c7;">
+          <mxGeometry as="geometry" x="510" y="380" width="210" height="75" />
+        </mxCell>
+        <mxCell id="publish" value="OrderCreated" edge="1" parent="1" source="relay" target="bus" style="html=1;fontFamily=Arial;fontSize=14;endArrow=block;endFill=1;strokeColor=#334155;labelBackgroundColor=#ffffff;rounded=0;dashed=1;endArrow=open;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="notifs" value="Notifications ownership boundary" vertex="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#172b42;strokeColor=#334155;swimlane;startSize=36;fillColor=#f0fdf4;">
+          <mxGeometry as="geometry" x="900" y="30" width="350" height="470" />
+        </mxCell>
+        <mxCell id="n-svc" value="Notification consumer" vertex="1" parent="notifs" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#172b42;strokeColor=#334155;rounded=1;fillColor=#dcfce7;">
+          <mxGeometry as="geometry" x="50" y="65" width="250" height="70" />
+        </mxCell>
+        <mxCell id="n-db" value="Notification DB + processed IDs" vertex="1" parent="notifs" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#172b42;strokeColor=#334155;rounded=1;fillColor=#f1f5f9;">
+          <mxGeometry as="geometry" x="50" y="300" width="250" height="90" />
+        </mxCell>
+        <mxCell id="consume" value="OrderCreated" edge="1" parent="1" source="bus" target="n-svc" style="html=1;fontFamily=Arial;fontSize=14;endArrow=block;endFill=1;strokeColor=#334155;labelBackgroundColor=#ffffff;rounded=0;dashed=1;endArrow=open;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="800" y="417" />
+              <mxPoint x="800" y="130" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dedup" value="deduplicate + store" edge="1" parent="1" source="n-svc" target="n-db" style="html=1;fontFamily=Arial;fontSize=14;endArrow=block;endFill=1;strokeColor=#334155;labelBackgroundColor=#ffffff;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="note" value="Illustrative at-least-once delivery model: consumers must handle duplicates. Outbox publication is not a distributed transaction." vertex="1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#172b42;strokeColor=#334155;text;strokeColor=none;fillColor=none;align=left;">
+          <mxGeometry as="geometry" x="30" y="550" width="1220" height="75" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

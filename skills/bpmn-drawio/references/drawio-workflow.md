@@ -108,7 +108,7 @@ Tests use synthetic inputs in this skill; no exam or student files are needed. K
 
 ```bash
 python3 PATH_TO_SKILL/scripts/package_skill.py --output-dir CANDIDATE
-python3 PATH_TO_SKILL/scripts/smoke_package.py CANDIDATE/bpmn-drawio-VERSION-candidate.zip --drawio-root SOURCE --report CANDIDATE/smoke.json
+python3 PATH_TO_SKILL/scripts/smoke_package.py CANDIDATE/bpmn-drawio-VERSION.zip --drawio-root SOURCE --report CANDIDATE/smoke.json
 ```
 
 The smoke test extracts into a new folder, refuses unsafe entries, compares every entry and the tool digest with the manifests, reruns the unit suite from the extracted copy and, with `--drawio-root`, creates, renders and strictly audits the demo there.

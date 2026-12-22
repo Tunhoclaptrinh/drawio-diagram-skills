@@ -1,0 +1,30 @@
+{
+  "source": "assets/examples.drawio",
+  "sourceSha256": "ff2048547c7544d1476b884836826a47388d7d7190f8691e2d3dc62922e3a8b6",
+  "tool": {
+    "version": "0.1.0",
+    "sha256": "268b7f708aeebb20efc0b1340be49bebeb50faf8d569ddc21259f1c84e378bb1",
+    "files": 6
+  },
+  "drawioCommit": "17b367b91dbab91804f852645788d7ffb46dcb79",
+  "viewerSha256": "15777571ef7c042b2a4a6c6d29052f416fbaaaae5dcf868521c4a3a75f2147d8",
+  "textMode": "plain",
+  "pages": [
+    {
+      "index": 1,
+      "id": "01 Synchronous request",
+      "name": "01 Synchronous request",
+      "stem": "01-01-synchronous-request",
+      "svg": "01-01-synchronous-request.svg",
+      "png": "01-01-synchronous-request.png"
+    },
+    {
+      "index": 2,
+      "id": "02 Outbox and asynchronous consumer",
+      "name": "02 Outbox and asynchronous consumer",
+      "stem": "02-02-outbox-and-asynchronous-consumer",
+      "svg": "02-02-outbox-and-asynchronous-consumer.svg",
+      "png": "02-02-outbox-and-asynchronous-consumer.png"
+    }
+  ]
+}
