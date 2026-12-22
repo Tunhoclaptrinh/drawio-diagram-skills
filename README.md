@@ -8,12 +8,12 @@ Six independent skill packages for editable native draw.io diagrams. Install one
 
 | Skill | Scope | Version |
 |---|---|---|
-| [bpmn-drawio](skills/bpmn-drawio/README.md) | BPMN process/collaboration | `1.0.0-rc.3` |
-| [usecase-drawio](skills/usecase-drawio/README.md) | UML use case | `0.1.0` |
-| [state-drawio](skills/state-drawio/README.md) | State machine / derived-state view | `0.1.0` |
-| [cfg-drawio](skills/cfg-drawio/README.md) | Source-code control-flow graph | `0.1.0` |
-| [architecture-drawio](skills/architecture-drawio/README.md) | Software architecture | `0.1.0` |
-| [sequence-drawio](skills/sequence-drawio/README.md) | UML sequence / BCE | `0.1.0` |
+| [bpmn-drawio](skills/bpmn-drawio/README.md) | BPMN process/collaboration | [`1.0.0-rc.3`](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases/tag/bpmn-drawio-v1.0.0-rc.3) |
+| [usecase-drawio](skills/usecase-drawio/README.md) | UML use case | [`0.1.0`](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases/tag/usecase-drawio-v0.1.0) |
+| [state-drawio](skills/state-drawio/README.md) | State machine / derived-state view | [`0.1.0`](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases/tag/state-drawio-v0.1.0) |
+| [cfg-drawio](skills/cfg-drawio/README.md) | Source-code control-flow graph | [`0.1.0`](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases/tag/cfg-drawio-v0.1.0) |
+| [architecture-drawio](skills/architecture-drawio/README.md) | Software architecture | [`0.1.0`](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases/tag/architecture-drawio-v0.1.0) |
+| [sequence-drawio](skills/sequence-drawio/README.md) | UML sequence / BCE | [`0.1.0`](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases/tag/sequence-drawio-v0.1.0) |
 
 This repository is the development workshop and release catalog. It is not a runtime dependency. Each package has a detailed Vietnamese README, notation/modeling notes, worked examples with assumptions, CLI commands and explicit limitations. The agent instructions and tools are in English.
 

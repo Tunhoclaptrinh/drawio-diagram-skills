@@ -8,12 +8,12 @@ Sáu bộ skill draw.io độc lập. Cài riêng một thư mục: hướng d�
 
 | Skill | Phạm vi / Scope | Version |
 |---|---|---|
-| [bpmn-drawio](skills/bpmn-drawio/README.md) | BPMN process / collaboration | `1.0.0-rc.3` |
-| [usecase-drawio](skills/usecase-drawio/README.md) | UML use case | `0.1.0` |
-| [state-drawio](skills/state-drawio/README.md) | Trạng thái / projection | `0.1.0` |
-| [cfg-drawio](skills/cfg-drawio/README.md) | Control-flow graph (CFG) | `0.1.0` |
-| [architecture-drawio](skills/architecture-drawio/README.md) | Kiến trúc phần mềm | `0.1.0` |
-| [sequence-drawio](skills/sequence-drawio/README.md) | UML sequence / BCE | `0.1.0` |
+| [bpmn-drawio](skills/bpmn-drawio/README.md) | BPMN process / collaboration | [`1.0.0-rc.3`](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases/tag/bpmn-drawio-v1.0.0-rc.3) |
+| [usecase-drawio](skills/usecase-drawio/README.md) | UML use case | [`0.1.0`](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases/tag/usecase-drawio-v0.1.0) |
+| [state-drawio](skills/state-drawio/README.md) | Trạng thái / projection | [`0.1.0`](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases/tag/state-drawio-v0.1.0) |
+| [cfg-drawio](skills/cfg-drawio/README.md) | Control-flow graph (CFG) | [`0.1.0`](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases/tag/cfg-drawio-v0.1.0) |
+| [architecture-drawio](skills/architecture-drawio/README.md) | Kiến trúc phần mềm | [`0.1.0`](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases/tag/architecture-drawio-v0.1.0) |
+| [sequence-drawio](skills/sequence-drawio/README.md) | UML sequence / BCE | [`0.1.0`](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases/tag/sequence-drawio-v0.1.0) |
 
 Xưởng này quản lý nguồn và phát hành chung; nó không phải dependency lúc dùng một skill. Mỗi thư mục có README riêng giải thích mô hình, cài đặt, CLI, ví dụ, giả định, lỗi thường gặp và giới hạn.
 
