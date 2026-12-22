@@ -1,0 +1,123 @@
+{
+  "sourceSha256": "e2b922734932d60686a3d7cf37ed1a0a4e1a8086d940b3c39ac75194f50aec1a",
+  "cells": 8,
+  "bounds": {
+    "x": 49.5,
+    "y": 19.5,
+    "width": 611,
+    "height": 351
+  },
+  "missingShapes": [],
+  "vertices": [
+    {
+      "id": "system",
+      "x": 220,
+      "y": 20,
+      "width": 440,
+      "height": 350
+    },
+    {
+      "id": "view",
+      "x": 310,
+      "y": 95,
+      "width": 250,
+      "height": 70
+    },
+    {
+      "id": "close",
+      "x": 310,
+      "y": 240,
+      "width": 250,
+      "height": 70
+    },
+    {
+      "id": "buyer",
+      "x": 50,
+      "y": 150,
+      "width": 65,
+      "height": 100
+    }
+  ],
+  "edges": [
+    {
+      "id": "u1",
+      "points": [
+        {
+          "x": 115,
+          "y": 193.54982762044847
+        },
+        {
+          "x": 333.08806145521174,
+          "y": 150.26657868788402
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "points": [
+        {
+          "x": 115,
+          "y": 206.91103208669804
+        },
+        {
+          "x": 335.52564262703066,
+          "y": 253.80517953700937
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": "system",
+      "text": "Dispute portal",
+      "x": 386,
+      "y": 28.5,
+      "width": 108,
+      "height": 19
+    },
+    {
+      "id": "view",
+      "text": "View dispute history",
+      "x": 364,
+      "y": 120.5,
+      "width": 142,
+      "height": 19
+    },
+    {
+      "id": "close",
+      "text": "Resolve dispute",
+      "x": 378,
+      "y": 265.5,
+      "width": 114,
+      "height": 19
+    },
+    {
+      "id": "buyer",
+      "text": "Buyer",
+      "x": 61.5,
+      "y": 257,
+      "width": 42,
+      "height": 19
+    }
+  ],
+  "pageIndex": 1,
+  "pageId": "Use case",
+  "pageName": "Use case",
+  "tool": {
+    "version": "1.0.0-rc.2",
+    "sha256": "57c1a7dad7a0cbd0fd6a98428bbad969bf034e17019826956f3dbc5fb1493256",
+    "files": 17
+  },
+  "drawioCommit": "17b367b91dbab91804f852645788d7ffb46dcb79",
+  "viewerSha256": "15777571ef7c042b2a4a6c6d29052f416fbaaaae5dcf868521c4a3a75f2147d8",
+  "textMode": "plain",
+  "flattenedLabels": [
+    "system",
+    "buyer",
+    "view",
+    "close",
+    "u1",
+    "u2"
+  ],
+  "svgSha256": "c4f8c30959b30eec3095c376a3d60b131ff68e4e9cda253140aece07d9d22ff2"
+}

@@ -1,0 +1,174 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="example-borrow" name="Borrow a book">
+    <mxGraphModel page="1" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v1" value="&lt;b&gt;Borrow a book&lt;/b&gt;" style="fontFamily=Arial;html=1;text;align=left;verticalAlign=middle;fontSize=22;fontColor=#172b42;" vertex="1" parent="1">
+          <mxGeometry x="30" y="14" width="1300" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="v2" value="&lt;b&gt;alt&lt;/b&gt;" style="fontFamily=Arial;html=1;shape=umlFrame;width=56;height=24;fillColor=#f1f5f9;strokeColor=#64748b;fontColor=#172b42;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="300" width="1220" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="v3" value="[copy available]" style="fontFamily=Arial;html=1;text;align=left;fontSize=13;fontStyle=2;fontColor=#172b42;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="104" y="302" width="1150" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="" style="fontFamily=Arial;html=1;edgeStyle=none;rounded=0;fontColor=#172b42;labelBackgroundColor=#ffffff;strokeColor=#334155;dashed=1;endArrow=none;strokeColor=#64748b;" edge="1" parent="1">
+          <mxGeometry relative="1" x="0" as="geometry">
+            <mxPoint x="40" y="428" as="sourcePoint" />
+            <mxPoint x="1260" y="428" as="targetPoint" />
+            <mxPoint x="0" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v5" value="[no copy left]" style="fontFamily=Arial;html=1;text;align=left;fontSize=13;fontStyle=2;fontColor=#172b42;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="50" y="430" width="420" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="v6" value="" style="fontFamily=Arial;html=1;shape=umlActor;fontColor=#172b42;strokeColor=#334155;fillColor=#ffffff;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="139.0" y="52" width="22" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="v7" value="&lt;b&gt;Reader&lt;/b&gt;" style="fontFamily=Arial;html=1;text;align=center;verticalAlign=top;fontSize=12;fontColor=#172b42;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="40" y="87" width="220" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" value="" style="fontFamily=Arial;html=1;edgeStyle=none;rounded=0;fontColor=#172b42;labelBackgroundColor=#ffffff;strokeColor=#334155;dashed=1;endArrow=none;strokeColor=#94a3b8;" edge="1" parent="1">
+          <mxGeometry relative="1" x="0" as="geometry">
+            <mxPoint x="150" y="126" as="sourcePoint" />
+            <mxPoint x="150" y="582" as="targetPoint" />
+            <mxPoint x="0" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v9" value="" style="fontFamily=Arial;html=1;shape=umlBoundary;fontColor=#172b42;strokeColor=#334155;fillColor=#dcfce7;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="377.0" y="52" width="46" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="v10" value="«boundary»&lt;br&gt;&lt;b&gt;Web&lt;/b&gt;" style="fontFamily=Arial;html=1;text;align=center;verticalAlign=top;fontSize=12;fontColor=#172b42;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="290" y="87" width="220" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" value="" style="fontFamily=Arial;html=1;edgeStyle=none;rounded=0;fontColor=#172b42;labelBackgroundColor=#ffffff;strokeColor=#334155;dashed=1;endArrow=none;strokeColor=#94a3b8;" edge="1" parent="1">
+          <mxGeometry relative="1" x="0" as="geometry">
+            <mxPoint x="400" y="126" as="sourcePoint" />
+            <mxPoint x="400" y="582" as="targetPoint" />
+            <mxPoint x="0" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v12" value="" style="fontFamily=Arial;html=1;shape=umlControl;fontColor=#172b42;strokeColor=#334155;fillColor=#dbeafe;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="633.0" y="52" width="34" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="v13" value="«control»&lt;br&gt;&lt;b&gt;loan service&lt;/b&gt;" style="fontFamily=Arial;html=1;text;align=center;verticalAlign=top;fontSize=12;fontColor=#172b42;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="540" y="87" width="220" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" value="" style="fontFamily=Arial;html=1;edgeStyle=none;rounded=0;fontColor=#172b42;labelBackgroundColor=#ffffff;strokeColor=#334155;dashed=1;endArrow=none;strokeColor=#94a3b8;" edge="1" parent="1">
+          <mxGeometry relative="1" x="0" as="geometry">
+            <mxPoint x="650" y="126" as="sourcePoint" />
+            <mxPoint x="650" y="582" as="targetPoint" />
+            <mxPoint x="0" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v15" value="" style="fontFamily=Arial;html=1;shape=umlEntity;fontColor=#172b42;strokeColor=#334155;fillColor=#e2e8f0;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="883.0" y="52" width="34" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="v16" value="«entity: database»&lt;br&gt;&lt;b&gt;Loan database&lt;/b&gt;" style="fontFamily=Arial;html=1;text;align=center;verticalAlign=top;fontSize=12;fontColor=#172b42;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="790" y="87" width="220" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" value="" style="fontFamily=Arial;html=1;edgeStyle=none;rounded=0;fontColor=#172b42;labelBackgroundColor=#ffffff;strokeColor=#334155;dashed=1;endArrow=none;strokeColor=#94a3b8;" edge="1" parent="1">
+          <mxGeometry relative="1" x="0" as="geometry">
+            <mxPoint x="900" y="126" as="sourcePoint" />
+            <mxPoint x="900" y="582" as="targetPoint" />
+            <mxPoint x="0" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v18" value="" style="fontFamily=Arial;html=1;shape=mxgraph.flowchart.direct_data;fontColor=#172b42;strokeColor=#334155;fillColor=#fde68a;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="1123.0" y="52" width="54" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="v19" value="«message broker»&lt;br&gt;&lt;b&gt;Broker&lt;/b&gt;" style="fontFamily=Arial;html=1;text;align=center;verticalAlign=top;fontSize=12;fontColor=#172b42;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="87" width="220" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="e20" value="" style="fontFamily=Arial;html=1;edgeStyle=none;rounded=0;fontColor=#172b42;labelBackgroundColor=#ffffff;strokeColor=#334155;dashed=1;endArrow=none;strokeColor=#94a3b8;" edge="1" parent="1">
+          <mxGeometry relative="1" x="0" as="geometry">
+            <mxPoint x="1150" y="126" as="sourcePoint" />
+            <mxPoint x="1150" y="582" as="targetPoint" />
+            <mxPoint x="0" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v21" value="" style="fontFamily=Arial;html=1;fillColor=#ffffff;strokeColor=#334155;isDecor=1;" vertex="1" parent="1">
+          <mxGeometry x="395" y="192" width="10" height="364" as="geometry" />
+        </mxCell>
+        <mxCell id="v22" value="" style="fontFamily=Arial;html=1;fillColor=#ffffff;strokeColor=#334155;isDecor=1;" vertex="1" parent="1">
+          <mxGeometry x="645" y="234" width="10" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" value="" style="fontFamily=Arial;html=1;edgeStyle=none;rounded=0;fontColor=#172b42;labelBackgroundColor=#ffffff;strokeColor=#334155;dashed=0;endArrow=block;endFill=1;endSize=8;" edge="1" parent="1">
+          <mxGeometry relative="1" x="0" as="geometry">
+            <mxPoint x="150" y="192" as="sourcePoint" />
+            <mxPoint x="395" y="192" as="targetPoint" />
+            <mxPoint x="0" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v24" value="1. press Borrow" style="fontFamily=Arial;html=1;text;align=center;verticalAlign=bottom;fontSize=13;fontColor=#172b42;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="154" y="173" width="242" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="e25" value="" style="fontFamily=Arial;html=1;edgeStyle=none;rounded=0;fontColor=#172b42;labelBackgroundColor=#ffffff;strokeColor=#334155;dashed=0;endArrow=block;endFill=1;endSize=8;" edge="1" parent="1">
+          <mxGeometry relative="1" x="0" as="geometry">
+            <mxPoint x="405" y="234" as="sourcePoint" />
+            <mxPoint x="645" y="234" as="targetPoint" />
+            <mxPoint x="0" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v26" value="2. POST /loans" style="fontFamily=Arial;html=1;text;align=center;verticalAlign=bottom;fontSize=13;fontColor=#172b42;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="404" y="215" width="242" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="e27" value="" style="fontFamily=Arial;html=1;edgeStyle=none;rounded=0;fontColor=#172b42;labelBackgroundColor=#ffffff;strokeColor=#334155;dashed=0;endArrow=block;endFill=1;endSize=8;" edge="1" parent="1">
+          <mxGeometry relative="1" x="0" as="geometry">
+            <mxPoint x="655" y="276" as="sourcePoint" />
+            <mxPoint x="900" y="276" as="targetPoint" />
+            <mxPoint x="0" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v28" value="3. save loan and outbox row" style="fontFamily=Arial;html=1;text;align=center;verticalAlign=bottom;fontSize=13;fontColor=#172b42;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="654" y="257" width="242" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="e29" value="" style="fontFamily=Arial;html=1;edgeStyle=none;rounded=0;fontColor=#172b42;labelBackgroundColor=#ffffff;strokeColor=#334155;dashed=0;endArrow=open;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" x="0" as="geometry">
+            <mxPoint x="655" y="368" as="sourcePoint" />
+            <mxPoint x="1150" y="368" as="targetPoint" />
+            <mxPoint x="0" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v30" value="4. loan.created" style="fontFamily=Arial;html=1;text;align=center;verticalAlign=bottom;fontSize=13;fontColor=#172b42;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="654" y="349" width="492" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="e31" value="" style="fontFamily=Arial;html=1;edgeStyle=none;rounded=0;fontColor=#172b42;labelBackgroundColor=#ffffff;strokeColor=#334155;dashed=1;endArrow=open;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" x="0" as="geometry">
+            <mxPoint x="645" y="410" as="sourcePoint" />
+            <mxPoint x="405" y="410" as="targetPoint" />
+            <mxPoint x="0" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v32" value="5. 201 loan" style="fontFamily=Arial;html=1;text;align=center;verticalAlign=bottom;fontSize=13;fontColor=#172b42;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="404" y="391" width="242" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="e33" value="" style="fontFamily=Arial;html=1;edgeStyle=none;rounded=0;fontColor=#172b42;labelBackgroundColor=#ffffff;strokeColor=#334155;dashed=1;endArrow=open;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" x="0" as="geometry">
+            <mxPoint x="650" y="492" as="sourcePoint" />
+            <mxPoint x="405" y="492" as="targetPoint" />
+            <mxPoint x="0" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v34" value="6. 409 NO_COPY" style="fontFamily=Arial;html=1;text;align=center;verticalAlign=bottom;fontSize=13;fontColor=#172b42;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="404" y="473" width="242" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="e35" value="" style="fontFamily=Arial;html=1;edgeStyle=none;rounded=0;fontColor=#172b42;labelBackgroundColor=#ffffff;strokeColor=#334155;dashed=1;endArrow=open;endSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" x="0" as="geometry">
+            <mxPoint x="395" y="552" as="sourcePoint" />
+            <mxPoint x="150" y="552" as="targetPoint" />
+            <mxPoint x="0" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v36" value="7. show result" style="fontFamily=Arial;html=1;text;align=center;verticalAlign=bottom;fontSize=13;fontColor=#172b42;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="154" y="533" width="242" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="v37" value="Filled arrow: synchronous call · open solid: asynchronous message · dashed: reply" style="fontFamily=Arial;html=1;text;align=left;fontSize=12;fontColor=#475569;" vertex="1" parent="1">
+          <mxGeometry x="30" y="596" width="1300" height="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,22 @@
+{
+  "source": "examples/sequence/borrow.drawio",
+  "sourceSha256": "27d16ce8ff415da0ba9a673a84e05822d55877d79c3d95bf29809ca5670d87bb",
+  "tool": {
+    "version": "1.0.0-rc.2",
+    "sha256": "57c1a7dad7a0cbd0fd6a98428bbad969bf034e17019826956f3dbc5fb1493256",
+    "files": 17
+  },
+  "drawioCommit": "17b367b91dbab91804f852645788d7ffb46dcb79",
+  "viewerSha256": "15777571ef7c042b2a4a6c6d29052f416fbaaaae5dcf868521c4a3a75f2147d8",
+  "textMode": "preserve",
+  "pages": [
+    {
+      "index": 1,
+      "id": "example-borrow",
+      "name": "Borrow a book",
+      "stem": "01-borrow-a-book",
+      "svg": "01-borrow-a-book.svg",
+      "png": "01-borrow-a-book.png"
+    }
+  ]
+}

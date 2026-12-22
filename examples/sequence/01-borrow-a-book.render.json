@@ -1,0 +1,503 @@
+{
+  "sourceSha256": "27d16ce8ff415da0ba9a673a84e05822d55877d79c3d95bf29809ca5670d87bb",
+  "cells": 39,
+  "bounds": {
+    "x": 30,
+    "y": 14,
+    "width": 1300,
+    "height": 603
+  },
+  "missingShapes": [],
+  "vertices": [
+    {
+      "id": "v1",
+      "x": 30,
+      "y": 14,
+      "width": 1300,
+      "height": 34
+    },
+    {
+      "id": "v2",
+      "x": 40,
+      "y": 300,
+      "width": 1220,
+      "height": 210
+    },
+    {
+      "id": "v3",
+      "x": 104,
+      "y": 302,
+      "width": 1150,
+      "height": 20
+    },
+    {
+      "id": "v5",
+      "x": 50,
+      "y": 430,
+      "width": 420,
+      "height": 18
+    },
+    {
+      "id": "v6",
+      "x": 139,
+      "y": 52,
+      "width": 22,
+      "height": 34
+    },
+    {
+      "id": "v7",
+      "x": 40,
+      "y": 87,
+      "width": 220,
+      "height": 32
+    },
+    {
+      "id": "v9",
+      "x": 377,
+      "y": 52,
+      "width": 46,
+      "height": 34
+    },
+    {
+      "id": "v10",
+      "x": 290,
+      "y": 87,
+      "width": 220,
+      "height": 32
+    },
+    {
+      "id": "v12",
+      "x": 633,
+      "y": 52,
+      "width": 34,
+      "height": 34
+    },
+    {
+      "id": "v13",
+      "x": 540,
+      "y": 87,
+      "width": 220,
+      "height": 32
+    },
+    {
+      "id": "v15",
+      "x": 883,
+      "y": 52,
+      "width": 34,
+      "height": 34
+    },
+    {
+      "id": "v16",
+      "x": 790,
+      "y": 87,
+      "width": 220,
+      "height": 32
+    },
+    {
+      "id": "v18",
+      "x": 1123,
+      "y": 52,
+      "width": 54,
+      "height": 34
+    },
+    {
+      "id": "v19",
+      "x": 1040,
+      "y": 87,
+      "width": 220,
+      "height": 32
+    },
+    {
+      "id": "v21",
+      "x": 395,
+      "y": 192,
+      "width": 10,
+      "height": 364
+    },
+    {
+      "id": "v22",
+      "x": 645,
+      "y": 234,
+      "width": 10,
+      "height": 180
+    },
+    {
+      "id": "v24",
+      "x": 154,
+      "y": 173,
+      "width": 242,
+      "height": 16
+    },
+    {
+      "id": "v26",
+      "x": 404,
+      "y": 215,
+      "width": 242,
+      "height": 16
+    },
+    {
+      "id": "v28",
+      "x": 654,
+      "y": 257,
+      "width": 242,
+      "height": 16
+    },
+    {
+      "id": "v30",
+      "x": 654,
+      "y": 349,
+      "width": 492,
+      "height": 16
+    },
+    {
+      "id": "v32",
+      "x": 404,
+      "y": 391,
+      "width": 242,
+      "height": 16
+    },
+    {
+      "id": "v34",
+      "x": 404,
+      "y": 473,
+      "width": 242,
+      "height": 16
+    },
+    {
+      "id": "v36",
+      "x": 154,
+      "y": 533,
+      "width": 242,
+      "height": 16
+    },
+    {
+      "id": "v37",
+      "x": 30,
+      "y": 596,
+      "width": 1300,
+      "height": 20
+    }
+  ],
+  "edges": [
+    {
+      "id": "e4",
+      "points": [
+        {
+          "x": 40,
+          "y": 428
+        },
+        {
+          "x": 1260,
+          "y": 428
+        }
+      ]
+    },
+    {
+      "id": "e8",
+      "points": [
+        {
+          "x": 150,
+          "y": 126
+        },
+        {
+          "x": 150,
+          "y": 582
+        }
+      ]
+    },
+    {
+      "id": "e11",
+      "points": [
+        {
+          "x": 400,
+          "y": 126
+        },
+        {
+          "x": 400,
+          "y": 582
+        }
+      ]
+    },
+    {
+      "id": "e14",
+      "points": [
+        {
+          "x": 650,
+          "y": 126
+        },
+        {
+          "x": 650,
+          "y": 582
+        }
+      ]
+    },
+    {
+      "id": "e17",
+      "points": [
+        {
+          "x": 900,
+          "y": 126
+        },
+        {
+          "x": 900,
+          "y": 582
+        }
+      ]
+    },
+    {
+      "id": "e20",
+      "points": [
+        {
+          "x": 1150,
+          "y": 126
+        },
+        {
+          "x": 1150,
+          "y": 582
+        }
+      ]
+    },
+    {
+      "id": "e23",
+      "points": [
+        {
+          "x": 150,
+          "y": 192
+        },
+        {
+          "x": 395,
+          "y": 192
+        }
+      ]
+    },
+    {
+      "id": "e25",
+      "points": [
+        {
+          "x": 405,
+          "y": 234
+        },
+        {
+          "x": 645,
+          "y": 234
+        }
+      ]
+    },
+    {
+      "id": "e27",
+      "points": [
+        {
+          "x": 655,
+          "y": 276
+        },
+        {
+          "x": 900,
+          "y": 276
+        }
+      ]
+    },
+    {
+      "id": "e29",
+      "points": [
+        {
+          "x": 655,
+          "y": 368
+        },
+        {
+          "x": 1150,
+          "y": 368
+        }
+      ]
+    },
+    {
+      "id": "e31",
+      "points": [
+        {
+          "x": 645,
+          "y": 410
+        },
+        {
+          "x": 405,
+          "y": 410
+        }
+      ]
+    },
+    {
+      "id": "e33",
+      "points": [
+        {
+          "x": 650,
+          "y": 492
+        },
+        {
+          "x": 405,
+          "y": 492
+        }
+      ]
+    },
+    {
+      "id": "e35",
+      "points": [
+        {
+          "x": 395,
+          "y": 552
+        },
+        {
+          "x": 150,
+          "y": 552
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": "v1",
+      "text": "<b>Borrow a book</b>",
+      "x": 32,
+      "y": 18,
+      "width": 154,
+      "height": 26
+    },
+    {
+      "id": "v2",
+      "text": "<b>alt</b>",
+      "x": 60.5,
+      "y": 304,
+      "width": 15,
+      "height": 16
+    },
+    {
+      "id": "v3",
+      "text": "[copy available]",
+      "x": 106,
+      "y": 309,
+      "width": 90,
+      "height": 16
+    },
+    {
+      "id": "v5",
+      "text": "[no copy left]",
+      "x": 52,
+      "y": 437,
+      "width": 74,
+      "height": 16
+    },
+    {
+      "id": "v7",
+      "text": "<b>Reader</b>",
+      "x": 129.5,
+      "y": 94,
+      "width": 41,
+      "height": 14
+    },
+    {
+      "id": "v10",
+      "text": "\u00abboundary\u00bb<br><b>Web</b>",
+      "x": 368.5,
+      "y": 94,
+      "width": 63,
+      "height": 29
+    },
+    {
+      "id": "v13",
+      "text": "\u00abcontrol\u00bb<br><b>loan service</b>",
+      "x": 615.5,
+      "y": 94,
+      "width": 69,
+      "height": 29
+    },
+    {
+      "id": "v16",
+      "text": "\u00abentity: database\u00bb<br><b>Loan database</b>",
+      "x": 851,
+      "y": 94,
+      "width": 98,
+      "height": 29
+    },
+    {
+      "id": "v19",
+      "text": "\u00abmessage broker\u00bb<br><b>Broker</b>",
+      "x": 1100.5,
+      "y": 94,
+      "width": 99,
+      "height": 29
+    },
+    {
+      "id": "v24",
+      "text": "1. press Borrow",
+      "x": 229.5,
+      "y": 170,
+      "width": 91,
+      "height": 16
+    },
+    {
+      "id": "v26",
+      "text": "2. POST /loans",
+      "x": 481,
+      "y": 212,
+      "width": 88,
+      "height": 16
+    },
+    {
+      "id": "v28",
+      "text": "3. save loan and outbox row",
+      "x": 693.5,
+      "y": 254,
+      "width": 163,
+      "height": 16
+    },
+    {
+      "id": "v30",
+      "text": "4. loan.created",
+      "x": 857,
+      "y": 346,
+      "width": 86,
+      "height": 16
+    },
+    {
+      "id": "v32",
+      "text": "5. 201 loan",
+      "x": 493,
+      "y": 388,
+      "width": 64,
+      "height": 16
+    },
+    {
+      "id": "v34",
+      "text": "6. 409 NO_COPY",
+      "x": 473.5,
+      "y": 470,
+      "width": 103,
+      "height": 16
+    },
+    {
+      "id": "v36",
+      "text": "7. show result",
+      "x": 235,
+      "y": 530,
+      "width": 80,
+      "height": 16
+    },
+    {
+      "id": "v37",
+      "text": "Filled arrow: synchronous call \u00b7 open solid: asynchronous message \u00b7 dashed: reply",
+      "x": 32,
+      "y": 603,
+      "width": 438,
+      "height": 14
+    }
+  ],
+  "pageIndex": 1,
+  "pageId": "example-borrow",
+  "pageName": "Borrow a book",
+  "tool": {
+    "version": "1.0.0-rc.2",
+    "sha256": "57c1a7dad7a0cbd0fd6a98428bbad969bf034e17019826956f3dbc5fb1493256",
+    "files": 17
+  },
+  "drawioCommit": "17b367b91dbab91804f852645788d7ffb46dcb79",
+  "viewerSha256": "15777571ef7c042b2a4a6c6d29052f416fbaaaae5dcf868521c4a3a75f2147d8",
+  "textMode": "preserve",
+  "flattenedLabels": [],
+  "svgSha256": "cd0710b16cb845940fdf75805178fa9fbee40d0391fa13e7d653153d93605470"
+}

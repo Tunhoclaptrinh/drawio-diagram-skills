@@ -1,0 +1,46 @@
+{
+  "source": "skills/drawio-diagrams/assets/model-examples.drawio",
+  "sourceSha256": "e2b922734932d60686a3d7cf37ed1a0a4e1a8086d940b3c39ac75194f50aec1a",
+  "tool": {
+    "version": "1.0.0-rc.2",
+    "sha256": "57c1a7dad7a0cbd0fd6a98428bbad969bf034e17019826956f3dbc5fb1493256",
+    "files": 17
+  },
+  "drawioCommit": "17b367b91dbab91804f852645788d7ffb46dcb79",
+  "viewerSha256": "15777571ef7c042b2a4a6c6d29052f416fbaaaae5dcf868521c4a3a75f2147d8",
+  "textMode": "plain",
+  "pages": [
+    {
+      "index": 1,
+      "id": "Use case",
+      "name": "Use case",
+      "stem": "01-use-case",
+      "svg": "01-use-case.svg",
+      "png": "01-use-case.png"
+    },
+    {
+      "index": 2,
+      "id": "Derived dispute state",
+      "name": "Derived dispute state",
+      "stem": "02-derived-dispute-state",
+      "svg": "02-derived-dispute-state.svg",
+      "png": "02-derived-dispute-state.png"
+    },
+    {
+      "index": 3,
+      "id": "CFG",
+      "name": "CFG",
+      "stem": "03-cfg",
+      "svg": "03-cfg.svg",
+      "png": "03-cfg.png"
+    },
+    {
+      "index": 4,
+      "id": "Architecture",
+      "name": "Architecture",
+      "stem": "04-architecture",
+      "svg": "04-architecture.svg",
+      "png": "04-architecture.png"
+    }
+  ]
+}

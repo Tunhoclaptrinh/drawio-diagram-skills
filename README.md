@@ -15,8 +15,10 @@ Most guides and examples are written in Vietnamese; the tooling, `SKILL.md` and 
 | Skill | Diagram type | Version | Status |
 |---|---|---|---|
 | [bpmn-drawio](skills/bpmn-drawio/README.md) | BPMN 2.0.2 Process / Collaboration | `1.0.0-rc.2` | Pre-release for trial and feedback |
+| [drawio-diagrams](skills/drawio-diagrams/SKILL.md) | Use case / state / CFG / architecture | `0.1.0` | Released |
+| [uml-drawio](skills/uml-drawio/SKILL.md) | UML sequence / BCE | `0.1.1` | Released |
 
-Each skill lives in `skills/<name>/` with its own version, tests and ZIP package. Other diagram types (for example UML, ERD, C4) are **planned, not implemented**; they will follow the same `skills/<type>-drawio/` layout.
+Each skill lives in `skills/<name>/` with its own version, tests and ZIP package. The sequence and general modeling skills are now available; ERD and dedicated C4 tooling remain planned; they will follow the same `skills/<type>-drawio/` layout.
 
 ![BPMN example: interlibrary loan, colour variant](examples/bpmn/interlibrary-loan/color/interlibrary-loan.png)
 
@@ -84,3 +86,13 @@ Not affiliated with or endorsed by OMG, JGraph (draw.io) or Bizagi. The colour p
 ## License
 
 [Apache-2.0](LICENSE). Copyright 2026 Tunhoclaptrinh — see [NOTICE](NOTICE). Keep LICENSE and NOTICE when redistributing.
+
+## General and sequence packages / Bộ mẫu mới
+
+- [Four general models with PNG/SVG](examples/general/README.md).
+- [Sequence source and preview](examples/sequence/README.md).
+- Download the individual ZIP and SHA256 from [Releases](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases). For Codex, copy the top-level skill folder to `~/.codex/skills/`; sequence rendering also needs the sibling `bpmn-drawio` skill and an external draw.io checkout.
+- Run `python3 -B tools/package_diagram_skills.py --output-dir dist` to create deterministic ZIPs and run tests from the extracted archives.
+- Run `python3 -B tools/render_new_skills.py --drawio-root DRAWIO --output-dir output/new-skills` for actual viewer integration.
+
+96 targeted unit tests across the three skills. These checks do not constitute complete UML/BPMN conformance, automatic business validation, or a performance benchmark. No dependencies are downloaded by the generic inspector.

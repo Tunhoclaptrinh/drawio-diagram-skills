@@ -1,0 +1,123 @@
+{
+  "sourceSha256": "e2b922734932d60686a3d7cf37ed1a0a4e1a8086d940b3c39ac75194f50aec1a",
+  "cells": 7,
+  "bounds": {
+    "x": 29.5,
+    "y": 69.5,
+    "width": 661,
+    "height": 210.5
+  },
+  "missingShapes": [],
+  "vertices": [
+    {
+      "id": "s0",
+      "x": 30,
+      "y": 70,
+      "width": 240,
+      "height": 80
+    },
+    {
+      "id": "s1",
+      "x": 450,
+      "y": 70,
+      "width": 240,
+      "height": 80
+    },
+    {
+      "id": "note",
+      "x": 30,
+      "y": 215,
+      "width": 660,
+      "height": 65
+    }
+  ],
+  "edges": [
+    {
+      "id": "open",
+      "points": [
+        {
+          "x": 270,
+          "y": 90
+        },
+        {
+          "x": 450,
+          "y": 89.99999999999997
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "points": [
+        {
+          "x": 450,
+          "y": 130.00000000000003
+        },
+        {
+          "x": 270,
+          "y": 130
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": "s0",
+      "text": "No open dispute",
+      "x": 91.5,
+      "y": 100.5,
+      "width": 117,
+      "height": 19
+    },
+    {
+      "id": "s1",
+      "text": "Open dispute exists",
+      "x": 499.5,
+      "y": 100.5,
+      "width": 141,
+      "height": 19
+    },
+    {
+      "id": "open",
+      "text": "open [valid]",
+      "x": 323,
+      "y": 83,
+      "width": 74,
+      "height": 16
+    },
+    {
+      "id": "close",
+      "text": "resolve [last open dispute]",
+      "x": 277,
+      "y": 123,
+      "width": 165,
+      "height": 16
+    },
+    {
+      "id": "note",
+      "text": "Illustrative derived state: recomputed from event history. Invalid events do not change this projection.",
+      "x": 32,
+      "y": 222,
+      "width": 658,
+      "height": 38
+    }
+  ],
+  "pageIndex": 2,
+  "pageId": "Derived dispute state",
+  "pageName": "Derived dispute state",
+  "tool": {
+    "version": "1.0.0-rc.2",
+    "sha256": "57c1a7dad7a0cbd0fd6a98428bbad969bf034e17019826956f3dbc5fb1493256",
+    "files": 17
+  },
+  "drawioCommit": "17b367b91dbab91804f852645788d7ffb46dcb79",
+  "viewerSha256": "15777571ef7c042b2a4a6c6d29052f416fbaaaae5dcf868521c4a3a75f2147d8",
+  "textMode": "plain",
+  "flattenedLabels": [
+    "s0",
+    "s1",
+    "open",
+    "close",
+    "note"
+  ],
+  "svgSha256": "c40fc2fd4c6df65f522836a7124dc3a12e6276ab8c0b0700d33a4e2e6402dc1b"
+}

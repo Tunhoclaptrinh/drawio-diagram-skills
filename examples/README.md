@@ -24,3 +24,8 @@ Reference solutions for exercises of a Software Business Analysis course (Phân 
 | [Exam 03 — Electronic device warranty, GPT solution (Đề 03 — Bảo hành thiết bị điện tử)](bpmn/coursework/exam-03-warranty-service/gpt/README.md) | One of three independent solutions to the same exercise |
 | [Exam 03 — Electronic device warranty, Gemini solution (Đề 03 — Bảo hành thiết bị điện tử)](bpmn/coursework/exam-03-warranty-service/gemini/README.md) | One of three independent solutions; includes zoomed detail crops |
 | [Practice — Food ordering app (Thực hành — Ứng dụng gọi đồ ăn)](bpmn/coursework/practice-food-delivery/README.md) | Three pages: overview; driver search, expiry and refund; preparation and delivery |
+
+## General and sequence
+
+- [Use case, state, CFG and architecture](general/README.md).
+- [UML sequence](sequence/README.md).

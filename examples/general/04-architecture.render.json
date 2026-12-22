@@ -1,0 +1,177 @@
+{
+  "sourceSha256": "e2b922734932d60686a3d7cf37ed1a0a4e1a8086d940b3c39ac75194f50aec1a",
+  "cells": 10,
+  "bounds": {
+    "x": 29.5,
+    "y": 79.5,
+    "width": 771,
+    "height": 405.5
+  },
+  "missingShapes": [],
+  "vertices": [
+    {
+      "id": "ui",
+      "x": 30,
+      "y": 80,
+      "width": 190,
+      "height": 80
+    },
+    {
+      "id": "api",
+      "x": 320,
+      "y": 80,
+      "width": 190,
+      "height": 80
+    },
+    {
+      "id": "svc",
+      "x": 610,
+      "y": 80,
+      "width": 190,
+      "height": 80
+    },
+    {
+      "id": "db",
+      "x": 610,
+      "y": 270,
+      "width": 190,
+      "height": 80
+    },
+    {
+      "id": "caption",
+      "x": 30,
+      "y": 420,
+      "width": 770,
+      "height": 65
+    }
+  ],
+  "edges": [
+    {
+      "id": "a1",
+      "points": [
+        {
+          "x": 220,
+          "y": 120
+        },
+        {
+          "x": 320,
+          "y": 120.00000000000001
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "points": [
+        {
+          "x": 510,
+          "y": 120
+        },
+        {
+          "x": 610,
+          "y": 120.00000000000001
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "points": [
+        {
+          "x": 705,
+          "y": 160
+        },
+        {
+          "x": 705,
+          "y": 270
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "id": "ui",
+      "text": "Web UI",
+      "x": 98.5,
+      "y": 110.5,
+      "width": 53,
+      "height": 19
+    },
+    {
+      "id": "api",
+      "text": "API gateway",
+      "x": 370,
+      "y": 110.5,
+      "width": 90,
+      "height": 19
+    },
+    {
+      "id": "svc",
+      "text": "Dispute service",
+      "x": 650.5,
+      "y": 110.5,
+      "width": 109,
+      "height": 19
+    },
+    {
+      "id": "db",
+      "text": "Service database",
+      "x": 643,
+      "y": 300.5,
+      "width": 124,
+      "height": 19
+    },
+    {
+      "id": "a1",
+      "text": "HTTPS",
+      "x": 246,
+      "y": 113,
+      "width": 48,
+      "height": 16
+    },
+    {
+      "id": "a2",
+      "text": "HTTP",
+      "x": 540,
+      "y": 113,
+      "width": 39,
+      "height": 16
+    },
+    {
+      "id": "a3",
+      "text": "SQL",
+      "x": 689,
+      "y": 208,
+      "width": 31,
+      "height": 16
+    },
+    {
+      "id": "caption",
+      "text": "Illustrative deployment view; arrows describe dependencies, not measured runtime health.",
+      "x": 32,
+      "y": 427,
+      "width": 639,
+      "height": 19
+    }
+  ],
+  "pageIndex": 4,
+  "pageId": "Architecture",
+  "pageName": "Architecture",
+  "tool": {
+    "version": "1.0.0-rc.2",
+    "sha256": "57c1a7dad7a0cbd0fd6a98428bbad969bf034e17019826956f3dbc5fb1493256",
+    "files": 17
+  },
+  "drawioCommit": "17b367b91dbab91804f852645788d7ffb46dcb79",
+  "viewerSha256": "15777571ef7c042b2a4a6c6d29052f416fbaaaae5dcf868521c4a3a75f2147d8",
+  "textMode": "plain",
+  "flattenedLabels": [
+    "ui",
+    "api",
+    "svc",
+    "db",
+    "a1",
+    "a2",
+    "a3",
+    "caption"
+  ],
+  "svgSha256": "136235dafa6cba155f0a341482f78979661045d6d8610868100679b9e838169b"
+}

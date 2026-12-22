@@ -51,3 +51,7 @@ Push over SSH: `git remote add origin git@github.com:Tunhoclaptrinh/drawio-diagr
 6. Check **Actions**: the `Skills` workflow must pass on Python 3.10/3.12/3.14. Run the `render` job once with **Run workflow** for a release.
 
 `dist/` is ignored by Git; release files are uploaded only as release assets.
+
+## Newer skill packages
+
+For `drawio-diagrams` and `uml-drawio`, use `python3 -B tools/package_diagram_skills.py --output-dir dist`. It packages each skill with its manifest, verifies digests and runs tests from a temporary extraction. ZIP names omit `-candidate`. Render with `tools/render_new_skills.py` before publishing, inspect all PNG pages, and attach the matching ZIP and SHA256 under the per-skill version tag. CI checks both packages in addition to the existing BPMN suite.

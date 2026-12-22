@@ -2,6 +2,14 @@
 
 Each skill is versioned separately. Git tags look like `<skill>-v<version>`, for example `bpmn-drawio-v1.0.0-rc.2`.
 
+## drawio-diagrams 0.1.0 — 2026-12-22
+
+First release for use case, derived state, numbered CFG and architecture artifacts. Includes four editable examples with PNG/SVG previews, a structural inspector and 15 unit tests. CFG complexity is withheld for invalid, unreachable, multiple-exit or non-terminating-arm models. Geometry/structure checks are not semantic certification.
+
+## uml-drawio 0.1.1 — 2026-12-22
+
+First published sequence package, based on the existing 0.1.0 workshop draft. Adds routing to the generic skill, preservation of manual edits, stale/missing render rejection and SVG hash checks. Six unit tests, an editable example and render previews. Activation inference remains limited across alternative operands; manual review is required.
+
 ## bpmn-drawio 1.0.0-rc.2 — 2026-10-22 (pre-release)
 
 First public release, for trial and feedback.
