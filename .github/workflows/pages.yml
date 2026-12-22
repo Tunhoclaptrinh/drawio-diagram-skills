@@ -1,38 +1,59 @@
 name: Deploy GitHub Pages
-
 on:
   push:
-    branches:
-      - main
+    branches: [main]
     paths:
       - 'docs/**'
+      - 'skills/**'
+      - 'tools/*site*'
+      - 'tools/tests/test_site.py'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
-
 permissions:
   contents: read
   pages: write
   id-token: write
-
 concurrency:
-  group: 'pages'
-  cancel-in-progress: false
-
+  group: pages
+  cancel-in-progress: true
 jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test static-site checks
+        run: python -B -m unittest discover -s tools/tests
+      - name: Build documentation from canonical skill sources
+        run: python -B tools/build_site.py --output-dir _site
+      - name: Check all generated references and the site size budget
+        run: python -B tools/check_site.py _site --max-bytes 2500000 --report /tmp/site-static.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Check desktop and mobile interactions in Chrome
+        run: node tools/check_site_browser.mjs _site /tmp/site-browser
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: site-browser-evidence
+          path: |
+            /tmp/site-browser/*.png
+            /tmp/site-browser/RESULT.json
+            /tmp/site-static.json
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
   deploy:
+    needs: build
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: 'docs'
-      - name: Deploy to GitHub Pages
+      - name: Deploy checked site
         id: deployment
         uses: actions/deploy-pages@v5

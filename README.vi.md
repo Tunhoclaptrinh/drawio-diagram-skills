@@ -11,7 +11,7 @@ Sáu bộ skill draw.io độc lập. Cài riêng một thư mục: hướng d�
 | [bpmn-drawio](skills/bpmn-drawio/README.md) | BPMN process / collaboration | [`1.0.0-rc.3`](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases/tag/bpmn-drawio-v1.0.0-rc.3) |
 | [usecase-drawio](skills/usecase-drawio/README.md) | UML use case | [`0.1.0`](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases/tag/usecase-drawio-v0.1.0) |
 | [state-drawio](skills/state-drawio/README.md) | Trạng thái / projection | [`0.1.0`](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases/tag/state-drawio-v0.1.0) |
-| [cfg-drawio](skills/cfg-drawio/README.md) | Control-flow graph (CFG) | [`0.1.0`](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases/tag/cfg-drawio-v0.1.0) |
+| [cfg-drawio](skills/cfg-drawio/README.md) | Control-flow graph (CFG) | [`0.1.1`](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases/tag/cfg-drawio-v0.1.1) |
 | [architecture-drawio](skills/architecture-drawio/README.md) | Kiến trúc phần mềm | [`0.1.0`](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases/tag/architecture-drawio-v0.1.0) |
 | [sequence-drawio](skills/sequence-drawio/README.md) | UML sequence / BCE | [`0.1.0`](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases/tag/sequence-drawio-v0.1.0) |
 
@@ -60,3 +60,9 @@ Bộ kiểm tìm lỗi trong phạm vi đã mô tả; không chứng nhận toà
 Renderer trung tính có bản sao được đóng trong từng bộ để giữ tính độc lập; khi sửa renderer, phải cập nhật và kiểm cả năm bộ liên quan. Đây là quyết định đóng gói, không phải liên kết runtime giữa các skill.
 
 [Contributing](CONTRIBUTING.md) · [Releasing](RELEASING.md) · [Changelog](CHANGELOG.md). [Apache-2.0](LICENSE); giữ LICENSE/NOTICE. Không được OMG/JGraph/Bizagi bảo trợ. BPMN rc.3 vẫn là pre-release; Linux đã được kiểm, Windows/macOS chưa được xác nhận đầy đủ.
+
+## Website tài liệu
+
+Trang chủ là catalog gọn; mỗi skill có trang riêng để cài đặt, đọc ví dụ và tải nguồn. Sổ tay BPMN được tách riêng. Ảnh/SVG/draw.io dùng tên theo hash, được phục vụ cùng site để tránh cache cũ và giảm phụ thuộc ngoài.
+
+[Hướng dẫn build, preview và kiểm trình duyệt](docs/site/README.md). `_site/` là đầu ra sinh tự động, không commit. Pages chỉ deploy sau khi kiểm link và giao diện đạt.

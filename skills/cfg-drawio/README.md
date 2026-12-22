@@ -1,6 +1,6 @@
 # cfg-drawio — Control-flow graphs (CFG)
 
-Phiên bản **0.1.0**. Đây là một bộ độc lập: cài riêng thư mục này là đủ để dùng mọi công cụ được mô tả. Không cần cài BPMN hoặc skill sơ đồ khác.
+Phiên bản **0.1.1**. Đây là một bộ độc lập: cài riêng thư mục này là đủ để dùng mọi công cụ được mô tả. Không cần cài BPMN hoặc skill sơ đồ khác.
 
 ## Mục đích
 

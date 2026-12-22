@@ -5,3 +5,4 @@ output/
 dist/
 drawio/
 .drawio-runtime/
+_site/

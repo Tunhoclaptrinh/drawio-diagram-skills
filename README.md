@@ -11,7 +11,7 @@ Six independent skill packages for editable native draw.io diagrams. Install one
 | [bpmn-drawio](skills/bpmn-drawio/README.md) | BPMN process/collaboration | [`1.0.0-rc.3`](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases/tag/bpmn-drawio-v1.0.0-rc.3) |
 | [usecase-drawio](skills/usecase-drawio/README.md) | UML use case | [`0.1.0`](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases/tag/usecase-drawio-v0.1.0) |
 | [state-drawio](skills/state-drawio/README.md) | State machine / derived-state view | [`0.1.0`](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases/tag/state-drawio-v0.1.0) |
-| [cfg-drawio](skills/cfg-drawio/README.md) | Source-code control-flow graph | [`0.1.0`](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases/tag/cfg-drawio-v0.1.0) |
+| [cfg-drawio](skills/cfg-drawio/README.md) | Source-code control-flow graph | [`0.1.1`](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases/tag/cfg-drawio-v0.1.1) |
 | [architecture-drawio](skills/architecture-drawio/README.md) | Software architecture | [`0.1.0`](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases/tag/architecture-drawio-v0.1.0) |
 | [sequence-drawio](skills/sequence-drawio/README.md) | UML sequence / BCE | [`0.1.0`](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases/tag/sequence-drawio-v0.1.0) |
 
@@ -62,3 +62,15 @@ Checks are selective. They are not full UML/BPMN certification, business validat
 The neutral rendering helpers are deliberately copied into each of the five newer packages to keep them self-contained. A renderer change must be propagated and checked across those copies; there are no cross-skill imports at runtime.
 
 [Contributing](CONTRIBUTING.md) · [Releasing](RELEASING.md) · [Changelog](CHANGELOG.md). [Apache-2.0](LICENSE); preserve LICENSE/NOTICE. Not affiliated with or endorsed by OMG, JGraph/draw.io or Bizagi.
+
+## Documentation website
+
+The site is generated from canonical skill references and assets. The home page is a compact catalog; each skill has its own page, installation guide, examples and source downloads. The extended BPMN material has a separate handbook. Static assets use content hashes and are served from the same origin.
+
+```bash
+python3 tools/build_site.py
+python3 tools/check_site.py _site
+python3 -m http.server 8000 --bind 127.0.0.1 --directory _site
+```
+
+Node 24 and Chrome are needed only for the optional browser checks, not for the site runtime or skill tooling. [Website source and checks](docs/site/README.md). Generated `_site/` is ignored; Pages builds and tests it before deployment.

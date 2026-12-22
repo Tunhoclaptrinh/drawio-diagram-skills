@@ -1,0 +1,8 @@
+[
+  {"name":"bpmn-drawio","label":"BPMN","category":"Quy trình nghiệp vụ","summary":"Mô hình participant, pool/lane, sự kiện, gateway và luồng thông điệp.","audience":"Phân tích nghiệp vụ · quy trình","examples":["Đặt trước thiết bị · có màu","Đặt trước thiết bị · đơn sắc"]},
+  {"name":"usecase-drawio","label":"Use case","category":"Mục tiêu người dùng","summary":"Xác định actor, ranh giới hệ thống và các quan hệ include/extend có căn cứ.","audience":"Yêu cầu · phạm vi chức năng","examples":["Mục tiêu của khách hàng","Include và extend trong đặt chỗ"]},
+  {"name":"state-drawio","label":"Trạng thái","category":"Vòng đời và sự kiện","summary":"Mô tả vòng đời thực thể hoặc trạng thái được tính từ lịch sử sự kiện.","audience":"Nghiệp vụ · event history","examples":["Vòng đời đơn hàng","Projection tranh chấp"]},
+  {"name":"cfg-drawio","label":"CFG","category":"Luồng điều khiển","summary":"Ánh xạ mã thành nút, cạnh và nhánh; tính CC trong phạm vi mô hình đã chọn.","audience":"Mã nguồn · kiểm thử hộp trắng","examples":["Một điều kiện if/else","Vòng lặp và nhánh trong thân","Điều kiện short-circuit"]},
+  {"name":"architecture-drawio","label":"Kiến trúc","category":"Thành phần và giao tiếp","summary":"Làm rõ ranh giới, quyền sở hữu dữ liệu và giao tiếp đồng bộ/bất đồng bộ.","audience":"Backend · thiết kế hệ thống","examples":["Request đồng bộ qua gateway","Outbox và consumer bất đồng bộ"]},
+  {"name":"sequence-drawio","label":"Sequence","category":"Tương tác theo thời gian","summary":"Theo dõi participant, call/reply, activation và các nhánh của một kịch bản.","audience":"Luồng xử lý · lời gọi hàm","examples":["Tra cứu và phản hồi","Nhánh thay thế và reply chung","Giao lại event và deduplication"]}
+]

@@ -2,6 +2,12 @@
 
 Each skill is versioned separately. Git tags look like `<skill>-v<version>`, for example `bpmn-drawio-v1.0.0-rc.2`.
 
+## Documentation website / cfg-drawio 0.1.1 — 2026-12-22
+
+Rebuilt GitHub Pages as a small static documentation site: searchable catalog, six dedicated skill pages, install guide and a separate preserved BPMN handbook. Added same-origin, content-hashed images/SVG/draw.io downloads, intrinsic image dimensions, responsive navigation, accessible lightbox and clipboard controls. Site generation reads canonical references and versions; deployment now checks links and desktop/mobile interactions before publishing. Removed the old monolithic index source.
+
+CFG 0.1.1 compacts the loop example and keeps both return edges separate from the exit. Node labels, edge directions and CC remain unchanged. Existing releases are retained rather than overwritten.
+
 ## Six independent packages — 2026-12-22
 
 Split the former general modeling skill into usecase-drawio, state-drawio, cfg-drawio and architecture-drawio. Sequence is now sequence-drawio. Every new package owns its renderer, parser, doctor, inspector/checker, tests, examples and packaging tool; no sibling installation is required. BPMN rc.3 adds self-contained example previews and consistent packaging. Retired broad legacy identifiers with a migration guide. Added source mappings, domain-specific references, fourteen reviewed preview pages, isolated ZIP tests/rendering, and clearer sequence parser errors.
