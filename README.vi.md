@@ -13,10 +13,10 @@ Bộ skill giúp AI agent (Claude Code và các agent đọc định dạng `SKI
 | Skill | Loại sơ đồ | Phiên bản | Trạng thái |
 |---|---|---|---|
 | [bpmn-drawio](skills/bpmn-drawio/README.md) | BPMN 2.0.2 Process / Collaboration | `1.0.0-rc.2` | Pre-release để dùng thử và góp ý |
-| [drawio-diagrams](skills/drawio-diagrams/SKILL.md) | Use case / trạng thái / CFG / kiến trúc | `0.1.0` | Phát hành |
-| [uml-drawio](skills/uml-drawio/SKILL.md) | UML sequence / BCE | `0.1.1` | Phát hành |
+| [drawio-diagrams](skills/drawio-diagrams/README.md) | Use case / trạng thái / CFG / kiến trúc | `0.1.1` | Phát hành |
+| [uml-drawio](skills/uml-drawio/README.md) | UML sequence / BCE | `0.1.2` | Phát hành |
 
-Mỗi skill nằm trong `skills/<tên>/`, có phiên bản, test và gói ZIP riêng. Các loại sơ đồ khác (ví dụ UML, ERD, C4) là **hướng mở rộng chưa triển khai**; khi thêm sẽ theo cùng cấu trúc `skills/<loai>-drawio/`.
+Mỗi skill nằm trong `skills/<tên>/`, có phiên bản, test và gói ZIP riêng. ERD và công cụ chuyên biệt cho C4 là **hướng mở rộng chưa triển khai**; khi thêm sẽ theo cùng cấu trúc `skills/<loai>-drawio/`.
 
 ## Tài liệu
 
@@ -78,12 +78,11 @@ Không liên kết hoặc được bảo trợ bởi OMG, JGraph (draw.io) hay B
 
 [Apache-2.0](LICENSE). Copyright 2026 Tunhoclaptrinh — xem [NOTICE](NOTICE). Khi phân phối lại cần giữ LICENSE và NOTICE.
 
-## General and sequence packages / Bộ mẫu mới
+## Mẫu tổng quát và sequence
 
-- [Four general models with PNG/SVG](examples/general/README.md).
-- [Sequence source and preview](examples/sequence/README.md).
-- Download the individual ZIP and SHA256 from [Releases](https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases). For Codex, copy the top-level skill folder to `~/.codex/skills/`; sequence rendering also needs the sibling `bpmn-drawio` skill and an external draw.io checkout.
-- Run `python3 -B tools/package_diagram_skills.py --output-dir dist` to create deterministic ZIPs and run tests from the extracted archives.
-- Run `python3 -B tools/render_new_skills.py --drawio-root DRAWIO --output-dir output/new-skills` for actual viewer integration.
+- [Use case, trạng thái, CFG, kiến trúc: mẫu và hướng dẫn](skills/drawio-diagrams/README.md).
+- [Sequence: mẫu BCE và hướng dẫn](skills/uml-drawio/README.md).
+- [Chọn skill, cài đặt và câu lệnh mẫu](docs/diagram-guide.md).
+- [Trang demo: xem ảnh và mở draw.io](https://tunhoclaptrinh.github.io/drawio-diagram-skills/#new-skills).
 
-96 targeted unit tests across the three skills. These checks do not constitute complete UML/BPMN conformance, automatic business validation, or a performance benchmark. No dependencies are downloaded by the generic inspector.
+96 test chọn lọc trên ba skill, smoke test từ ZIP đã giải nén và render thật. Đây không phải chứng nhận đầy đủ UML/BPMN hoặc benchmark hiệu năng. Hai ZIP mới kèm ảnh PNG để đọc offline; tên skill cũ được giữ để không làm hỏng cấu hình đang dùng.

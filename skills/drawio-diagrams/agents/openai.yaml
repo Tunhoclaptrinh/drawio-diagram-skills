@@ -1,3 +1,4 @@
 interface:
-  display_name: "Draw.io · UML, CFG và kiến trúc"
-  short_description: "Vẽ draw.io từ yêu cầu, mã nguồn và kiểm ảnh xuất"
+  display_name: "Draw.io · Use case, trạng thái, CFG, kiến trúc"
+  short_description: "Vẽ và rà sơ đồ từ yêu cầu hoặc mã nguồn"
+  default_prompt: "Use $drawio-diagrams to create or review the requested editable diagram, map it to the source, export previews and report the checks performed."

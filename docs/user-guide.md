@@ -4,6 +4,8 @@
 
 Dành cho người dùng AI agent để vẽ hoặc rà soát sơ đồ BPMN trong draw.io: sinh viên, người làm phân tích nghiệp vụ, người viết tài liệu quy trình. Phiên bản: `1.0.0-rc.2`.
 
+Muốn vẽ loại khác? Xem [hướng dẫn chọn skill, mẫu và cài đặt](diagram-guide.md).
+
 ## Mục lục
 
 1. [Skill làm gì, không làm gì](#1-skill-làm-gì-không-làm-gì)

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="drawio-diagram-skills: Bộ công cụ và Skill AI Agent mô hình hóa BPMN 2.0.2 chuyên nghiệp trên draw.io. Hướng dẫn sử dụng, quy tắc chuẩn OMG, chẩn đoán bố cục và thư viện ví dụ trực quan.">
-  <title>drawio-diagram-skills · Hướng dẫn BPMN &amp; Tài liệu trực quan</title>
+  <meta name="description" content="drawio-diagram-skills: Bộ skill draw.io cho BPMN, use case, trạng thái, CFG, kiến trúc và UML sequence. Hướng dẫn sử dụng, quy tắc chuẩn OMG, chẩn đoán bố cục và thư viện ví dụ trực quan.">
+  <title>drawio-diagram-skills · Chọn skill, xem mẫu và tải bản phát hành</title>
   <style>
     :root {
       --primary: #0f2338;
@@ -520,23 +520,23 @@
   <header class="hero">
     <div class="hero-container">
       <div class="badge-bar">
-        <span class="badge badge-release">Release v1.0.0-rc.2</span>
+        <span class="badge badge-release">BPMN · 1.0.0-rc.2</span>
         <span class="badge badge-spec">Normative: OMG BPMN 2.0.2</span>
         <span class="badge">Apache-2.0 License</span>
         <span class="badge">Engine: draw.io 17b367b</span>
       </div>
       <h1 class="hero-title">drawio-diagram-skills</h1>
       <p class="hero-subtitle">
-        Bộ công cụ &amp; Skill AI Agent mô hình hóa BPMN 2.0.2 chuyên nghiệp trên draw.io.
-        Thiết kế theo 4 tầng chất lượng: <strong>Nghiệp vụ thực tế &rarr; Ký pháp chuẩn OMG &rarr; Bố cục hình học thật &rarr; Hệ màu tương phản cao</strong>.
+        Bộ skill vẽ và rà sơ đồ BPMN, use case, trạng thái, CFG, kiến trúc và UML sequence.
+        Thiết kế theo 4 tầng chất lượng: <strong>Nghiệp vụ thực tế &rarr; Ký pháp phù hợp &rarr; Bố cục dễ đọc &rarr; Hệ màu tương phản cao</strong>.
       </p>
       <div class="hero-actions">
         <a href="https://github.com/Tunhoclaptrinh/drawio-diagram-skills" class="btn btn-primary" target="_blank" rel="noopener">
           <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
           Mã nguồn trên GitHub
         </a>
-        <a href="https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases/tag/bpmn-drawio-v1.0.0-rc.2" class="btn btn-secondary" target="_blank" rel="noopener">
-          Tải ZIP Phát hành (rc.2)
+        <a href="https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases" class="btn btn-secondary" target="_blank" rel="noopener">
+          Tải ZIP và SHA256
         </a>
         <a href="user-guide.html" class="btn btn-secondary" style="display:none;" id="guide-link">Hướng dẫn chi tiết</a>
       </div>
@@ -546,6 +546,7 @@
   <!-- STICKY TOP NAV -->
   <nav class="top-nav" aria-label="Mục lục hướng dẫn">
     <div class="nav-container">
+      <a href="#new-skills">Chọn skill &amp; xem mẫu</a>
       <a href="#triet-ly">1. Triết lý &amp; Phạm vi</a>
       <a href="#cai-dat">2. Cài đặt &amp; Prompt Agent</a>
       <a href="#cli">3. Bộ công cụ CLI</a>
@@ -559,12 +560,14 @@
 
   <!-- MAIN CONTENT -->
   <main class="content">
-    <section id="new-skills" class="section">
-      <h2>Use case, trạng thái, CFG, kiến trúc và sequence</h2>
-      <p>Đã bổ sung <strong>drawio-diagrams 0.1.0</strong> và <strong>uml-drawio 0.1.1</strong>, cùng mẫu draw.io chỉnh sửa được và PNG/SVG. Mẫu là minh họa, không phải minh chứng chạy một dự án cụ thể.</p>
-      <p><a href="https://github.com/Tunhoclaptrinh/drawio-diagram-skills/tree/main/examples/general">Bốn mẫu tổng quát</a> · <a href="https://github.com/Tunhoclaptrinh/drawio-diagram-skills/tree/main/examples/sequence">Mẫu sequence</a> · <a href="https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases">Tải ZIP và SHA256</a></p>
-      <p>96 test đơn vị trên ba skill; có smoke test từ ZIP đã giải nén và kiểm tra render thật. Công cụ kiểm cấu trúc/hình học không thay thế đối chiếu nghiệp vụ và ký pháp.</p>
-    </section>
+    <section id="new-skills" class="card">
+      <h2 class="section-title">Chọn đúng skill, mở mẫu và xem ảnh</h2>
+      <p>Ba skill có phạm vi riêng. Mẫu bên dưới là minh họa; không phải minh chứng chạy phần mềm hay yêu cầu của một dự án cụ thể.</p>
+      <div class="grid-3">
+<article class="feature-box"><h3>BPMN</h3><p><code>bpmn-drawio</code> · 1.0.0-rc.2</p><p>Quy trình và cộng tác nghiệp vụ.</p><p><a href="https://github.com/Tunhoclaptrinh/drawio-diagram-skills/blob/main/skills/bpmn-drawio/README.md">Hướng dẫn và mẫu</a> · <a href="https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases">Tải gói</a></p></article>
+<article class="feature-box"><h3>Use case · State · CFG · Architecture</h3><p><code>drawio-diagrams</code> · 0.1.1</p><p>Mục tiêu người dùng, trạng thái, luồng điều khiển và kiến trúc.</p><p><a href="https://github.com/Tunhoclaptrinh/drawio-diagram-skills/blob/main/skills/drawio-diagrams/README.md">Hướng dẫn và mẫu</a> · <a href="https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases">Tải gói</a></p></article>
+<article class="feature-box"><h3>UML sequence</h3><p><code>uml-drawio</code> · 0.1.2</p><p>Lifeline BCE, lời gọi, phản hồi và các nhánh tương tác.</p><p><a href="https://github.com/Tunhoclaptrinh/drawio-diagram-skills/blob/main/skills/uml-drawio/README.md">Hướng dẫn và mẫu</a> · <a href="https://github.com/Tunhoclaptrinh/drawio-diagram-skills/releases">Tải gói</a></p></article>
+</div><h3>Ảnh demo có nguồn chỉnh sửa được</h3><div class="grid-2"><figure><div class="case-img-wrap" onclick="openZoom('https://raw.githubusercontent.com/Tunhoclaptrinh/drawio-diagram-skills/main/examples/general/01-use-case.png', 'Use case')"><img src="https://raw.githubusercontent.com/Tunhoclaptrinh/drawio-diagram-skills/main/examples/general/01-use-case.png" alt="Use case" loading="lazy"></div><figcaption><strong>Use case</strong> · <a href="https://github.com/Tunhoclaptrinh/drawio-diagram-skills/blob/main/skills/drawio-diagrams/assets/model-examples.drawio">Mở draw.io</a> · <a href="https://raw.githubusercontent.com/Tunhoclaptrinh/drawio-diagram-skills/main/skills/drawio-diagrams/assets/model-examples.drawio" download>Tải nguồn</a></figcaption></figure><figure><div class="case-img-wrap" onclick="openZoom('https://raw.githubusercontent.com/Tunhoclaptrinh/drawio-diagram-skills/main/examples/general/02-derived-dispute-state.png', 'Trạng thái suy ra từ lịch sử')"><img src="https://raw.githubusercontent.com/Tunhoclaptrinh/drawio-diagram-skills/main/examples/general/02-derived-dispute-state.png" alt="Trạng thái suy ra từ lịch sử" loading="lazy"></div><figcaption><strong>Trạng thái suy ra từ lịch sử</strong> · <a href="https://github.com/Tunhoclaptrinh/drawio-diagram-skills/blob/main/skills/drawio-diagrams/assets/model-examples.drawio">Mở draw.io</a> · <a href="https://raw.githubusercontent.com/Tunhoclaptrinh/drawio-diagram-skills/main/skills/drawio-diagrams/assets/model-examples.drawio" download>Tải nguồn</a></figcaption></figure><figure><div class="case-img-wrap" onclick="openZoom('https://raw.githubusercontent.com/Tunhoclaptrinh/drawio-diagram-skills/main/examples/general/03-cfg.png', 'CFG đánh số · CC = 2 theo mẫu')"><img src="https://raw.githubusercontent.com/Tunhoclaptrinh/drawio-diagram-skills/main/examples/general/03-cfg.png" alt="CFG đánh số · CC = 2 theo mẫu" loading="lazy"></div><figcaption><strong>CFG đánh số · CC = 2 theo mẫu</strong> · <a href="https://github.com/Tunhoclaptrinh/drawio-diagram-skills/blob/main/skills/drawio-diagrams/assets/model-examples.drawio">Mở draw.io</a> · <a href="https://raw.githubusercontent.com/Tunhoclaptrinh/drawio-diagram-skills/main/skills/drawio-diagrams/assets/model-examples.drawio" download>Tải nguồn</a></figcaption></figure><figure><div class="case-img-wrap" onclick="openZoom('https://raw.githubusercontent.com/Tunhoclaptrinh/drawio-diagram-skills/main/examples/general/04-architecture.png', 'Kiến trúc dịch vụ minh họa')"><img src="https://raw.githubusercontent.com/Tunhoclaptrinh/drawio-diagram-skills/main/examples/general/04-architecture.png" alt="Kiến trúc dịch vụ minh họa" loading="lazy"></div><figcaption><strong>Kiến trúc dịch vụ minh họa</strong> · <a href="https://github.com/Tunhoclaptrinh/drawio-diagram-skills/blob/main/skills/drawio-diagrams/assets/model-examples.drawio">Mở draw.io</a> · <a href="https://raw.githubusercontent.com/Tunhoclaptrinh/drawio-diagram-skills/main/skills/drawio-diagrams/assets/model-examples.drawio" download>Tải nguồn</a></figcaption></figure><figure><div class="case-img-wrap" onclick="openZoom('https://raw.githubusercontent.com/Tunhoclaptrinh/drawio-diagram-skills/main/examples/sequence/01-borrow-a-book.png', 'UML sequence và nhánh alt')"><img src="https://raw.githubusercontent.com/Tunhoclaptrinh/drawio-diagram-skills/main/examples/sequence/01-borrow-a-book.png" alt="UML sequence và nhánh alt" loading="lazy"></div><figcaption><strong>UML sequence và nhánh alt</strong> · <a href="https://github.com/Tunhoclaptrinh/drawio-diagram-skills/blob/main/examples/sequence/borrow.drawio">Mở draw.io</a> · <a href="https://raw.githubusercontent.com/Tunhoclaptrinh/drawio-diagram-skills/main/examples/sequence/borrow.drawio" download>Tải nguồn</a></figcaption></figure></div><p>Ảnh PNG cũng có trong hai ZIP mới để đọc offline. Bộ công cụ có 96 test chọn lọc, kiểm gói đã giải nén và render thật; vẫn cần rà nguồn, ký pháp và ảnh trước khi bàn giao. Các mục bên dưới trình bày chi tiết riêng cho BPMN.</p></section>
 
     <!-- 1. TRIẾT LÝ & PHẠM VI -->
     <section id="triet-ly" class="card">

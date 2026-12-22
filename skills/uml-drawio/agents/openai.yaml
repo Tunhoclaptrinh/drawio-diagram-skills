@@ -1,0 +1,4 @@
+interface:
+  display_name: "Draw.io · UML sequence"
+  short_description: "Vẽ sequence với BCE, activation và nhánh tương tác"
+  default_prompt: "Use $uml-drawio to create or review an editable UML sequence diagram from the supplied source, render it and inspect the interaction and layout."
